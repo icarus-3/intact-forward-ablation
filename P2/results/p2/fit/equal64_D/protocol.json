@@ -1,0 +1,19 @@
+{
+  "tag": "equal64_D",
+  "label": "D",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "steps": 6400,
+  "batch": 16,
+  "kind": "relative",
+  "source": "s1",
+  "pretrained": false,
+  "data_sha256": "a39e4e92faff0a297501ddd3e61ddb5af30dcfb69427ac95ad8b1e7d458516c5",
+  "goal_sha256": "e24edeb85f0499d6f9c95f40cfaafcc6e8dad6504f0d52410fa830e521c4d711",
+  "scenes": "d3961ea299fd0f94551c122a042c0c2a4b3116e6ba967773717931424ee5185f",
+  "purpose": "secondary controls for training duration and initialization, excluded from the maturity decision",
+  "reference": "c31bb18f433e6a0cf7e2398f80051b59cd0754c4edcd4854428b7b4ee6423b84"
+}

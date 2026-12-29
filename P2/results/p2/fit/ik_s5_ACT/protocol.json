@@ -1,0 +1,15 @@
+{
+  "tag": "ik_s5_ACT",
+  "steps": 6400,
+  "batch": 16,
+  "source": "ik_s5",
+  "seeds": [
+    3072
+  ],
+  "data_sha256": "1ec0bf9c677a981a1cee551d41053e46ab5516a40ba6065e2df1859488d88e57",
+  "goal_sha256": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+  "episodes": 1000,
+  "scenes": "d3961ea299fd0f94551c122a042c0c2a4b3116e6ba967773717931424ee5185f",
+  "parent": "c31bb18f433e6a0cf7e2398f80051b59cd0754c4edcd4854428b7b4ee6423b84",
+  "purpose": "Check learnability of the new demonstration source with the independently fixed ACT recipe"
+}

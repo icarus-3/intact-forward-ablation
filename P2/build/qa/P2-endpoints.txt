@@ -1,0 +1,8 @@
+wave 1 | logical GPU 0 | ik_s5_B seed 3073 | python -m scale fit 3073 --n 1000 --group B
+wave 1 | logical GPU 1 | ik_s5_D seed 3073 | python -m scale fit 3073 --n 1000 --group D
+wave 1 | logical GPU 2 | ik_s1_B seed 3073 | python -m scale fit 3073 --n 40 --group B
+wave 1 | logical GPU 3 | ik_s1_D seed 3073 | python -m scale fit 3073 --n 40 --group D
+wave 2 | logical GPU 0 | ik_s5_B seed 3074 | python -m scale fit 3074 --n 1000 --group B
+wave 2 | logical GPU 1 | ik_s5_D seed 3074 | python -m scale fit 3074 --n 1000 --group D
+wave 2 | logical GPU 2 | ik_s1_B seed 3074 | python -m scale fit 3074 --n 40 --group B
+wave 2 | logical GPU 3 | ik_s1_D seed 3074 | python -m scale fit 3074 --n 40 --group D

@@ -1,0 +1,73 @@
+{
+  "tag": "dp_rel64",
+  "label": "DP-long",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "steps": 6400,
+  "data_sha256": "a39e4e92faff0a297501ddd3e61ddb5af30dcfb69427ac95ad8b1e7d458516c5",
+  "dev": [
+    {
+      "tag": "dp_rel64",
+      "dev_fit": "568d2aef9a1fdfeb00b803b6b53d5e55cec521612863d8aecf1c81075f4fba2e",
+      "score": [
+        2,
+        3,
+        3,
+        5,
+        0.21888864040374756
+      ],
+      "args": {
+        "tag": "dp_rel64",
+        "family": "diffusion",
+        "kind": "relative",
+        "seed": 4002,
+        "pretrained": false,
+        "fp32": false,
+        "dataset": "s1",
+        "steps": 6400,
+        "batch": 16,
+        "ddim": 16,
+        "lr": null
+      },
+      "resets": [
+        "b0962037a7139b24d8a636cc03c92db64f23498ef38d366462de2f1bd0c17738",
+        "372f7555b64a641482bc349e2d122993b127da591e1f5b286e6779aab3773ebd",
+        "4948ac6ff4c4432c33982de09d8d3d294ee45d1345c28a3f22442fac8e40ef78",
+        "c3410e35c57bc9b550cedd161bd4f182d81870a9fd4cef3b138fe919d7031ded",
+        "6b14fc15f1e95145ddb38ebe10690702646ad3b830846e3553f113baac358581",
+        "c89935d83b3d96ffb01cab5416eb2107f4a99f7e2ad1604063649c710c9238b0",
+        "981b6b2ce0d106225d549a6cd54387681c76267beea51c23f8198bcdd8d02e74",
+        "77b21ce7a4ccae24c5cc95711856f78c2374f6b6cd680b8d016d8fa4075d73c8"
+      ],
+      "traces": [
+        "a190f055ec8348d6b5a24b6e602db34952e1f8bcbfc8b8745474efa5e143d7e4",
+        "cc582c4e06983b7dd5a8c953a4beb5bdf5cdd526969d16b310c27e3cab5a8171",
+        "9cd6c66a026bea165cb578c69c1d1381f68a5b2e849c501baf33861d0d90297e",
+        "b761d55005831027a613502f27943e9c3244594f8bd82f17d1d98e5482903bf3",
+        "a3b3e0c7f5dfb9f43bc83b62679d6b63fd59a7337c99c34223e8656ef51b3492",
+        "6d89c9915b7a18a075705839816cdc8280d4152af6a0cf4b2835ff5b56d7571b",
+        "aa74915ffb94db34e473046d210d65597fd2985f0bfe43616bfa8b758a1da015",
+        "93d253670f0000eda4278b27a50de2c45b759296d4c4b4a44f4534008b185029"
+      ]
+    }
+  ],
+  "recipe": {
+    "tag": "dp_rel64",
+    "family": "diffusion",
+    "kind": "relative",
+    "seed": 4002,
+    "pretrained": false,
+    "fp32": false,
+    "dataset": "s1",
+    "steps": 6400,
+    "batch": 16,
+    "ddim": 16,
+    "lr": null
+  },
+  "rules": "6c45201439f3c797c771cba107b76a9ed95e2c68af038e8c48c23148b21d4b58",
+  "scenes": "d3961ea299fd0f94551c122a042c0c2a4b3116e6ba967773717931424ee5185f",
+  "goal_sha256": "e24edeb85f0499d6f9c95f40cfaafcc6e8dad6504f0d52410fa830e521c4d711"
+}

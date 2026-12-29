@@ -1,3 +1,7 @@
+> **公开版请先看 [复现指南](../REPRODUCE.md)。** 本文保留本地实验记录。公开版按阶段拆包，第三方运行环境和上游仿真资源由安装脚本获取。旧版大包名称和启动方式仅供追溯。
+>
+> **For the public release use [REPRODUCE.md](../REPRODUCE.md).** The local archive names and runtime instructions below describe the original workstation bundle.
+
 # 抓滚筒的三维控制与失败重试
 
 **建议先不租四卡。** 本机已跑通训练、闭环、重放和权重回传。预训练 ACT 用官方 40 条示范抓稳 42/50。B、D 在新采 1,000 条时都抓稳 0/50。另取 16 个新起点，只用训练集时序替换夹爪指令，B、D 分别从 0 次提升到 9 次和 7 次。下一步优先解决策略何时闭爪及能否持续握持。
@@ -64,7 +68,7 @@ B、D 均保留 Goal Loss、Local 和 SIGReg。D 另加训练期 Forward，推�
 
 ## 查看与复算
 
-- [一页简报](P2-brief.pdf) 汇总关键结论。[交互报告](../INTACT-P2.html) 可离线查看起点对照、夹爪曲线、13 段回放和统计口径。选取的实录用于解释差异，成功率均按完整评测集计算。
+- [一页简报](P2-brief.pdf) 汇总关键结论。[交互报告](https://github.com/icarus-3/intact-forward-ablation/releases/download/v1.0.0/INTACT-P2.html) 可离线查看起点对照、夹爪曲线、13 段回放和统计口径。选取的实录用于解释差异，成功率均按完整评测集计算。
 - [夹爪对比](P2-gripper.mp4) 并排展示起点 475200、475204 的 B、D 及定时版。这是分别满足“仅定时 D 抓稳”和“定时 B 抓稳而定时 D 只达原生成功”的首个起点。[滑落重试](P2-retry.mp4) 展示起点 550001、550006 的一次抓回和一次重试失败。
 - [表格目录](tables) 中 cells.csv、paired.csv 汇总正常任务。position_probe.csv、future_sensitivity.csv、action_probe.csv、assisted_summary.csv 与 gripper_summary.csv 记录诊断。autonomous.csv、branch.csv、feedback.csv、retry_denominators.csv 和 sensor.csv 记录恢复效果。compute.csv 给出本机耗时。
 - P2-train.tar.gz（1.06 GiB）用于只训练，P2-offline.tar.gz（2.47 GiB）用于训练加本地仿真。二选一。启动方式见 START.md。

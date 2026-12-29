@@ -1,0 +1,25 @@
+{
+  "mode": "sim",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.9.1+cpu",
+    "cuda": null,
+    "gpu": null
+  },
+  "numpy": "1.26.4",
+  "cv2": "4.11.0",
+  "torchvision": "0.24.1+cpu",
+  "seconds": 18.875,
+  "sapien": "3.0.3",
+  "physics": {
+    "index": 1,
+    "seed": 100001,
+    "success": true,
+    "n_actions": 149,
+    "frames": 30,
+    "max_error": 0.0,
+    "trace": "e46c06bf19de19d9399413c851fee030d8357e21196ec71dbb9eff7679d71666"
+  },
+  "reset": true,
+  "other_libs": []
+}

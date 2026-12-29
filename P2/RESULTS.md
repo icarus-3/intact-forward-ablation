@@ -1,3 +1,7 @@
+> **公开版请先看 [复现指南](../REPRODUCE.md)。** 本文保留本地实验记录。公开版按阶段拆包，第三方运行环境和上游仿真资源由安装脚本获取。旧版大包名称和启动方式仅供追溯。
+>
+> **For the public release use [REPRODUCE.md](../REPRODUCE.md).** The local archive names and runtime instructions below describe the original workstation bundle.
+
 # 在另一台机器上复算本机结果
 
 本包只提供实验数据、训练产物、相机记录和复核脚本。无需把它上传到付费机器。下述核验需要 Linux x86-64。请从一个全新的空目录开始，使用下载时随附的 SHA256SUMS.txt 确认文件指纹后再解压。避免把本机验证结果和后续新运行的结果混在一起。

@@ -1,0 +1,42 @@
+[
+  {
+    "number": 1,
+    "n": 40,
+    "windows": 2237,
+    "frames": 3637,
+    "bank": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+    "train": "b49f387dcda8b7f646e95703e9ff9c046dff7976979d8563cc843233b9437346"
+  },
+  {
+    "number": 2,
+    "n": 100,
+    "windows": 5556,
+    "frames": 9056,
+    "bank": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+    "train": "cd34cc0b14c2b80deaaa914fe8d009f24334840446e1d2749bef4f341f6ac6f0"
+  },
+  {
+    "number": 3,
+    "n": 250,
+    "windows": 13863,
+    "frames": 22613,
+    "bank": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+    "train": "f2d76cf03f0b4fd4a5607762dd3945b02cd88f3a231cfbeeb6777d2594ad5181"
+  },
+  {
+    "number": 4,
+    "n": 500,
+    "windows": 27817,
+    "frames": 45317,
+    "bank": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+    "train": "5e167f78cc1b183b6a6ff15567b01ed08b6d56ede833abe188ea47823dfffcd7"
+  },
+  {
+    "number": 5,
+    "n": 1000,
+    "windows": 55691,
+    "frames": 90691,
+    "bank": "1c6f9bdd5e4fae56f9cadc70fa21e99cee3ddd3b74be48d592f015a30e1991a5",
+    "train": "1ec0bf9c677a981a1cee551d41053e46ab5516a40ba6065e2df1859488d88e57"
+  }
+]

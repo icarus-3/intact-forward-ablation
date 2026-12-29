@@ -1,0 +1,117 @@
+{
+  "tag": "dp_rel",
+  "label": "DP",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "steps": 1600,
+  "data_sha256": "a39e4e92faff0a297501ddd3e61ddb5af30dcfb69427ac95ad8b1e7d458516c5",
+  "dev": [
+    {
+      "tag": "dp_abs",
+      "dev_fit": "10e56df2f316e3da833e88ab0ab9d97f74fec6973d008bc589ca725042701281",
+      "score": [
+        0,
+        0,
+        0,
+        1,
+        0.0
+      ],
+      "args": {
+        "tag": "dp_abs",
+        "family": "diffusion",
+        "kind": "absolute",
+        "seed": 4002,
+        "pretrained": false,
+        "fp32": false,
+        "dataset": "s1",
+        "steps": 1600,
+        "batch": 16,
+        "ddim": 16,
+        "lr": null
+      },
+      "resets": [
+        "b0962037a7139b24d8a636cc03c92db64f23498ef38d366462de2f1bd0c17738",
+        "372f7555b64a641482bc349e2d122993b127da591e1f5b286e6779aab3773ebd",
+        "4948ac6ff4c4432c33982de09d8d3d294ee45d1345c28a3f22442fac8e40ef78",
+        "c3410e35c57bc9b550cedd161bd4f182d81870a9fd4cef3b138fe919d7031ded",
+        "6b14fc15f1e95145ddb38ebe10690702646ad3b830846e3553f113baac358581",
+        "c89935d83b3d96ffb01cab5416eb2107f4a99f7e2ad1604063649c710c9238b0",
+        "981b6b2ce0d106225d549a6cd54387681c76267beea51c23f8198bcdd8d02e74",
+        "77b21ce7a4ccae24c5cc95711856f78c2374f6b6cd680b8d016d8fa4075d73c8"
+      ],
+      "traces": [
+        "78e56847621e1618df7fc964f751d53a17fe85671c3718b31d9399056ca672a5",
+        "be75a960f9a86de5bb0f57203e2f66a8591e2c882c9a8ed4fb191ae9bac14593",
+        "802c7641749c60eb2efe9fe7f936f88dfd8c9cc8b7477d07b99b7d6f0c29547f",
+        "6c0d5aa41b7e6bef4d59ebba40ee6590f19e62c3be034b65b14b0e1305b438cd",
+        "d994855dead25d65b3f5e18fabe176a736dcf8e2eac0dcc4f888393b94764c29",
+        "4e73f022f6e319f47c008a7823e752aff572ea13937ad9e69336319bc3e32a31",
+        "968f03f06e2f3c9c0a58359fc46d929e30de5c1741277b0530cb008d37bd41a9",
+        "b8d3205707a3ff372330512225169d125f11206c7b5ab02990433574bf6a6afb"
+      ]
+    },
+    {
+      "tag": "dp_rel",
+      "dev_fit": "cdd9b5deb0dd8df97c2faa6d277e28d971db620eca1c3ad5e0165d55b1c8f30d",
+      "score": [
+        0,
+        0,
+        0,
+        3,
+        0.0006955265998840332
+      ],
+      "args": {
+        "tag": "dp_rel",
+        "family": "diffusion",
+        "kind": "relative",
+        "seed": 4002,
+        "pretrained": false,
+        "fp32": false,
+        "dataset": "s1",
+        "steps": 1600,
+        "batch": 16,
+        "ddim": 16,
+        "lr": null
+      },
+      "resets": [
+        "b0962037a7139b24d8a636cc03c92db64f23498ef38d366462de2f1bd0c17738",
+        "372f7555b64a641482bc349e2d122993b127da591e1f5b286e6779aab3773ebd",
+        "4948ac6ff4c4432c33982de09d8d3d294ee45d1345c28a3f22442fac8e40ef78",
+        "c3410e35c57bc9b550cedd161bd4f182d81870a9fd4cef3b138fe919d7031ded",
+        "6b14fc15f1e95145ddb38ebe10690702646ad3b830846e3553f113baac358581",
+        "c89935d83b3d96ffb01cab5416eb2107f4a99f7e2ad1604063649c710c9238b0",
+        "981b6b2ce0d106225d549a6cd54387681c76267beea51c23f8198bcdd8d02e74",
+        "77b21ce7a4ccae24c5cc95711856f78c2374f6b6cd680b8d016d8fa4075d73c8"
+      ],
+      "traces": [
+        "2379e6e10e489517ffb8a45fbcb4c023c76c4c989745a01008dbceb56d8d0085",
+        "fdfd19541661e10ab13a14567c0341548d9ede0287480733a866179d8932ca27",
+        "62c8e2be751b0d470472f1c0d70ca1b2173ac9a3e141b3a8ae2beeebe65395e2",
+        "263b69f7b229a2c967de4ea381aeb5425d35ac2a7daf747e31f4dc3a53d85c94",
+        "be0de1d701d70fdcb519c693cc44b5042fbccb35f0c17ea803959f9aa9d5b20f",
+        "f98179e3f392598c5a138b5e623fb6929f3734ac7b874f26ab77a6c64fec5d23",
+        "e5a4583300707b449621995ce04639ee5d13a9906335da89b88b8bb581268428",
+        "708764eb556284d279324c98080f6cef389295bfa168d1d966103447ea700e6d"
+      ]
+    }
+  ],
+  "recipe": {
+    "tag": "dp_rel",
+    "family": "diffusion",
+    "kind": "relative",
+    "seed": 4002,
+    "pretrained": false,
+    "fp32": false,
+    "dataset": "s1",
+    "steps": 1600,
+    "batch": 16,
+    "ddim": 16,
+    "lr": null
+  },
+  "rules": "6c45201439f3c797c771cba107b76a9ed95e2c68af038e8c48c23148b21d4b58",
+  "scenes": "d3961ea299fd0f94551c122a042c0c2a4b3116e6ba967773717931424ee5185f",
+  "goal_sha256": "e24edeb85f0499d6f9c95f40cfaafcc6e8dad6504f0d52410fa830e521c4d711"
+}

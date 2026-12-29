@@ -5,3 +5,13 @@ __pycache__/
 .cache/
 *.tar.gz
 *.part
+downloads/
+P2/verification/
+P2/p2vendor/
+P2/robot/upstream/
+P2/robot/demonstrations/
+P2/robot/assets-cache/
+P2/robot/RoboTwin/assets/
+P2/robot/RoboTwin/envs/
+P2/robot/RoboTwin/env_cfg/
+P2/robot/RoboTwin/data/

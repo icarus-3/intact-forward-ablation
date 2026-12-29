@@ -1,0 +1,43 @@
+{
+  "mode": "transfer",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.9.1+cpu",
+    "cuda": null,
+    "gpu": null
+  },
+  "numpy": "1.26.4",
+  "cv2": "4.11.0",
+  "torchvision": "0.24.1+cpu",
+  "seconds": 19.605,
+  "executed": [
+    {
+      "tag": "startup_B",
+      "trace": "7f09c86f19b587c30bca8937db52eaa94c41afafc92094638fb635dd924ebf8a",
+      "actor": "9570e8ab4416a600b357c300dcef517de0c80015c28cf731921e325b1144dae5",
+      "commands": 15,
+      "feedback": 3
+    },
+    {
+      "tag": "startup_D",
+      "trace": "a99ede55b454dc841c7cd658db4e5ab1fc3edac4007d43ee8aaf070697afd6c7",
+      "actor": "5c38b5cb45134ced32a5eb13e992ce332f5602021fbf1adccdf90d051953b50f",
+      "commands": 15,
+      "feedback": 3
+    },
+    {
+      "tag": "startup_ACT",
+      "trace": "b066567c1434ca959af1710cde0a6d6fb1dbc9196110d3ab3374cb65a00ff4b9",
+      "actor": "290d3d637c62d1b722c65b8a78bff36e45cd0e57e4d325b5439a5214f8ca77e6",
+      "commands": 15,
+      "feedback": 3
+    },
+    {
+      "tag": "startup_DP",
+      "trace": "c7074b848417a9493c3ce7b8bda89f44ccc4519f8467a622d6a4dbda1a929942",
+      "actor": "ba0f4eec0d564f4ef51edb062ce85d9f50578e8b53ed7afc1cc734d4cfd3135b",
+      "commands": 15,
+      "feedback": 3
+    }
+  ]
+}

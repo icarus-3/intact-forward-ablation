@@ -1,0 +1,117 @@
+{
+  "tag": "act_img_rel64",
+  "label": "ACT-ImageNet-long",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "steps": 6400,
+  "data_sha256": "a39e4e92faff0a297501ddd3e61ddb5af30dcfb69427ac95ad8b1e7d458516c5",
+  "dev": [
+    {
+      "tag": "act_img_abs64",
+      "dev_fit": "f62e6aad71a8c281dc52e0cc198606204d3a9788ae19514d22473aa7fc322b76",
+      "score": [
+        0,
+        3,
+        4,
+        7,
+        0.15407496690750122
+      ],
+      "args": {
+        "tag": "act_img_abs64",
+        "family": "act",
+        "kind": "absolute",
+        "seed": 4002,
+        "pretrained": true,
+        "fp32": false,
+        "dataset": "s1",
+        "steps": 6400,
+        "batch": 16,
+        "ddim": 16,
+        "lr": null
+      },
+      "resets": [
+        "b0962037a7139b24d8a636cc03c92db64f23498ef38d366462de2f1bd0c17738",
+        "372f7555b64a641482bc349e2d122993b127da591e1f5b286e6779aab3773ebd",
+        "4948ac6ff4c4432c33982de09d8d3d294ee45d1345c28a3f22442fac8e40ef78",
+        "c3410e35c57bc9b550cedd161bd4f182d81870a9fd4cef3b138fe919d7031ded",
+        "6b14fc15f1e95145ddb38ebe10690702646ad3b830846e3553f113baac358581",
+        "c89935d83b3d96ffb01cab5416eb2107f4a99f7e2ad1604063649c710c9238b0",
+        "981b6b2ce0d106225d549a6cd54387681c76267beea51c23f8198bcdd8d02e74",
+        "77b21ce7a4ccae24c5cc95711856f78c2374f6b6cd680b8d016d8fa4075d73c8"
+      ],
+      "traces": [
+        "ca4c1353411efa0cbfb6bbff13639a1f5aef690ccf137221a954af030fc5713c",
+        "de5883176399c69317aeb9e3fbf61bce2fe09242693ad295f5b3bf19e7bcf418",
+        "c706cf54dbec80e4ffa23dcfe5a2a47b159f2c6994ba6382f55dd19e44115929",
+        "7ea04760392f49483cee3dc7705386e6a13f08cc44c9881b38d40823a069f57e",
+        "33e154ed1addf3a8b36de0b574d9d91b140ce8e46abe623104710f647d675c94",
+        "5335811ac9a9f7914f44f45b3b98abe21270b9bebfde81153ac650779ffd3484",
+        "b278533a860400fbaf9cc8233aa697c21e52c0c631f561e70c5e6d0a91c7cd7b",
+        "f0594f0082a4ed581b8cfc28cfc9ea741cf4eeff1dc8d9c66f48ffa458e82384"
+      ]
+    },
+    {
+      "tag": "act_img_rel64",
+      "dev_fit": "ee0ef7b07d24eacfbe80c0bdb7b81b41deae68589524e28514e98bdbd39e010d",
+      "score": [
+        8,
+        8,
+        8,
+        8,
+        0.4676845669746399
+      ],
+      "args": {
+        "tag": "act_img_rel64",
+        "family": "act",
+        "kind": "relative",
+        "seed": 4002,
+        "pretrained": true,
+        "fp32": false,
+        "dataset": "s1",
+        "steps": 6400,
+        "batch": 16,
+        "ddim": 16,
+        "lr": null
+      },
+      "resets": [
+        "b0962037a7139b24d8a636cc03c92db64f23498ef38d366462de2f1bd0c17738",
+        "372f7555b64a641482bc349e2d122993b127da591e1f5b286e6779aab3773ebd",
+        "4948ac6ff4c4432c33982de09d8d3d294ee45d1345c28a3f22442fac8e40ef78",
+        "c3410e35c57bc9b550cedd161bd4f182d81870a9fd4cef3b138fe919d7031ded",
+        "6b14fc15f1e95145ddb38ebe10690702646ad3b830846e3553f113baac358581",
+        "c89935d83b3d96ffb01cab5416eb2107f4a99f7e2ad1604063649c710c9238b0",
+        "981b6b2ce0d106225d549a6cd54387681c76267beea51c23f8198bcdd8d02e74",
+        "77b21ce7a4ccae24c5cc95711856f78c2374f6b6cd680b8d016d8fa4075d73c8"
+      ],
+      "traces": [
+        "bd175fc5dcf904f1ba6f39ea1c0f8054824764b2a78b609723b2e30cfc709b3f",
+        "de2928430679a72d5b2d452cdc064b5dfc7cf6fa82342472267ba0fee20c5323",
+        "af40e309d17465d54d21f7b3824dc509e00c6d05d2c18d7692786cfe1f4352c0",
+        "9b0ab18978ccb53fec293056066e17309eb355f123f5515f9e4417d60cdc3de4",
+        "ee81da5659eae3ac026eb51acffc4acae80fd64a7cf7c03064c538662b8a1084",
+        "37a4dfe943de8523ef062051538a9d8d69fc9fdfd1eaaa5877afbe34d6f7af10",
+        "da0e09979d30e6ab7a159235369f5ccb467c37972bf97104c0d03d61c3e29aa9",
+        "2a0679e696ce44c92b7ad9721db3742b66e5a7d87477c34034e809a32c66099d"
+      ]
+    }
+  ],
+  "recipe": {
+    "tag": "act_img_rel64",
+    "family": "act",
+    "kind": "relative",
+    "seed": 4002,
+    "pretrained": true,
+    "fp32": false,
+    "dataset": "s1",
+    "steps": 6400,
+    "batch": 16,
+    "ddim": 16,
+    "lr": null
+  },
+  "rules": "6c45201439f3c797c771cba107b76a9ed95e2c68af038e8c48c23148b21d4b58",
+  "scenes": "d3961ea299fd0f94551c122a042c0c2a4b3116e6ba967773717931424ee5185f",
+  "goal_sha256": "e24edeb85f0499d6f9c95f40cfaafcc6e8dad6504f0d52410fa830e521c4d711"
+}

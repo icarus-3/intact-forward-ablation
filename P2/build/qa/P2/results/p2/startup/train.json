@@ -1,0 +1,26 @@
+{
+  "mode": "train",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER"
+  },
+  "numpy": "2.2.6",
+  "cv2": "4.13.0",
+  "torchvision": "0.24.1+cu128",
+  "seconds": 2.591,
+  "gpus": [
+    {
+      "slot": 0,
+      "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "sm": [
+        8,
+        9
+      ],
+      "vram_mib": 16375
+    }
+  ],
+  "init": "d005ab773040ccc36b46b3bfd876e2b646ce639a44faf45e19ab6dfcac38752b",
+  "staging_gib": 570.6
+}

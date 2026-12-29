@@ -1,6 +1,6 @@
 # INTACT · Forward ablation
 
-[中文](#中文) · [English](#english) · [PushT PDF](P1/INTACT-P1.pdf) · [RoboTwin PDF](P2/P2-brief.pdf) · [Downloads / 下载](https://github.com/icarus-3/intact-forward-ablation/releases/tag/v1.0.0)
+[中文](#中文) · [English](#english) · [PushT PDF](P1/INTACT-P1.pdf) · [RoboTwin PDF](P2/P2-brief.pdf) · [复现步骤 / Reproduction](REPRODUCE.md) · [Downloads / 下载](https://github.com/icarus-3/intact-forward-ablation/releases/tag/v1.0.0)
 
 ```bash
 git clone https://github.com/icarus-3/intact-forward-ablation.git
@@ -22,6 +22,8 @@ PushT 使用三个配对训练种子，每个种子 1,818 个留出起点。加�
 
 **复核**　上方命令需要 Python 3.10+，无需 GPU、第三方包或训练数据。脚本从逐回合记录复算主要数字。完整方法见[八组消融](P1/results/p1/summary/速查/03_八组留出起点.csv)、[配对结果](P1/results/p1/summary/速查/02_配对差.csv)和[三维实验](P2/tables/cells.csv)。
 
+运行 `python3 fetch.py reports` 即可将全部交互报告下载到 `downloads/`，浏览器打开即可查看。需要重跑闭环、核对权重或从头训练时，请看[分步复现指南](REPRODUCE.md)。
+
 ## English
 
 **Does Forward training help when the predictor is removed at inference?** On PushT, the gain persists after freezing the ViT and projector and training fresh, identically initialized actors. B and D share Goal, Local and SIGReg. Only D learns action-conditioned forward prediction. Both use fresh RGB every five primitive actions. The experiment isolates the training effect. It does not measure the marginal value of online planning.
@@ -29,6 +31,8 @@ PushT 使用三个配对训练种子，每个种子 1,818 个留出起点。加�
 PushT uses three paired seeds and 1,818 held-out starts per seed. Adding SADL to D gave −2.90 pp (95% scene interval −5.87 to +0.02). On RoboTwin, the 40-demo comparison used one seed and 6,400 updates. The paired interval for D minus B spans −10 to +22 pp. Pretrained ACT held 42/50. With 1,000 newly collected demonstrations, B and D each held 0/50. On ten matched drops, explicit visual and timer retry rules each recovered five, versus zero for unmodified ACT.
 
 **Verify** with Python 3.10+ using the commands above. No GPU or dependencies are needed to recount the exported episodes. This check does not retrain policies. Intervals describe test scenes, not training-seed variability.
+
+Run `python3 fetch.py reports` for offline HTML reports in `downloads/`. See the [reproduction guide](REPRODUCE.md) for checkpoints, replay, raw audits and training.
 
 ## Sources / 来源
 

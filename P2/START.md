@@ -1,3 +1,7 @@
+> **公开版请先看 [复现指南](../REPRODUCE.md)。** 本文保留本地实验记录。公开版按阶段拆包，第三方运行环境和上游仿真资源由安装脚本获取。旧版大包名称和启动方式仅供追溯。
+>
+> **For the public release use [REPRODUCE.md](../REPRODUCE.md).** The local archive names and runtime instructions below describe the original workstation bundle.
+
 # 抓滚筒本机验证与云端运行说明
 
 这是 RoboTwin 2.0 的双臂抓滚筒实验，基于公开的 SADL、ACT、Diffusion Policy 和自建示范采集器。它检验一个仿真任务的控制与扰动恢复能力。没有使用 INTACT-Zero 的私有代码、权重或训练数据。

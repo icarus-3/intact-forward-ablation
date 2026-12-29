@@ -9,3 +9,5 @@ This independent reproduction uses the public SADL implementation. The article a
 - [LeRobot](https://github.com/huggingface/lerobot), [Diffusers](https://github.com/huggingface/diffusers) and [PyTorch](https://pytorch.org/) supply the ACT and Diffusion Policy components. See P2/p2/upstream.py for the exact files and hashes.
 
 Third-party software, datasets, assets and weights retain their original terms. This repository grants no additional license to upstream material.
+
+The public P2 audit uses only numeric joint origins, axes and contact transforms extracted from the ALOHA AgileX description and roller models 0 and 2 in RoboTwin. Files in P2/calibration are for offline calculations only. Full simulation loads the original assets separately.
