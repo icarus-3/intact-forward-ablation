@@ -4,8 +4,7 @@
 
 **推理时移除预测器，训练阶段学习预测未来状态还能改善控制吗？** 在 PushT 上，加入 Forward 训练使成功率提高了 **31.17 个百分点**。冻结视觉编码器并重新训练控制器后，优势仍然保留。RoboTwin 三维抓取暂未观察到稳定收益。
 
-本项目独立复现公开的 [INTACT](https://arxiv.org/abs/2607.26056) 和 [SADL](https://github.com/zju3dv/SADL) 方法，未使用 INTACT-Zero 的私有代码、权重或数据。
-
+本项目独立复现公开的 [INTACT](https://arxiv.org/abs/2607.26056) 和 [SADL](https://github.com/zju3dv/SADL) 方法
 ## 快速复核
 
 使用 Python 3.10 或更高版本。脚本仅依赖标准库，从逐回合记录复算主要结果，无需 GPU、训练数据或模型权重。
