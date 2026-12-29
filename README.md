@@ -4,7 +4,7 @@
 
 **Does learning to predict future states improve control when the predictor is removed at inference?** On PushT, training with forward prediction improved success by **31.17 percentage points**. The gain persisted when we froze the visual encoder and trained a new actor. On RoboTwin, the grasping results remain inconclusive.
 
-This independent reproduction uses the public [INTACT](https://arxiv.org/abs/2607.26056) and [SADL](https://github.com/zju3dv/SADL) methods. It uses no private INTACT-Zero code, weights or data.
+This independent reproduction uses the public [INTACT](https://arxiv.org/abs/2607.26056) and [SADL](https://github.com/zju3dv/SADL) methods.
 
 ## Check the results
 
