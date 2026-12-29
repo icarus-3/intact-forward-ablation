@@ -1,0 +1,12 @@
+﻿index,release_end_touch,release_end_table,release_end_alarm,stay_end_touch,stay_end_table,stay_end_alarm
+1,True,True,True,True,False,False
+2,False,True,False,True,False,False
+3,True,True,True,True,False,False
+4,False,True,False,True,False,False
+5,True,True,True,True,False,False
+6,True,True,False,True,False,False
+7,True,True,False,True,False,False
+11,True,True,False,True,False,False
+12,True,True,False,True,False,False
+14,False,True,False,True,False,False
+15,True,True,True,True,False,False

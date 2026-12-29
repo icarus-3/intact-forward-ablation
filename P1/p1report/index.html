@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>%%TITLE%%</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+<div class="top"><div class="wrap nav">
+<a class="logo" href="#title" aria-label="返回首页"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24"><path fill="#14a38c" d="M2 2h20v7h-7v13H9V9H2z"/><circle cx="4" cy="17" r="3" fill="#f0b562"/></svg> INTACT <span>P1</span></a>
+<nav>%%NAV%%</nav><span class="stamp">%%STAGE%%</span>
+</div></div>
+<main class="wrap">
+<header class="lede" id="title">
+<div class="cap">%%KICKER%%</div>
+<h1>%%HEADING%%</h1>
+<p class="summary">%%SUMMARY%%</p>
+%%LANDING%%
+</header>
+%%BODY%%
+<footer><b>INTACT</b> &nbsp; / &nbsp; 本机复现实验 &emsp;•&emsp; 只使用保存在本页的数据。首次打开后可离线查看。 <a href="#title">回到顶部 ↑</a></footer>
+</main>
+<script type="application/json" id="payload">%%PAYLOAD%%</script>
+<script type="application/json" id="rollouts">%%MOVIES%%</script>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const db=JSON.parse(byId("payload").textContent);
+const groupNames={B:"B/B",D:"D/D",BB:"B/B",DD:"D/D",EE:"E/E",BD:"B/D",DB:"D/B",BD_lin:"B/D 对齐",DB_lin:"D/B 对齐",frozen_B:"冻结 B",frozen_D:"冻结 D",frozen_h_B:"重训投影 B",frozen_h_D:"重训投影 D"};
+const cases={novel:"留出起点",cold:"清空历史",standard:"标准 T",short:"短 T",elbow:"L 形",far:"远目标"};
+const num=(x,n=1)=>Number(x).toFixed(n).replace(/^-0\.0+$/,"0."+"0".repeat(n)).replace("-","−");
+const sign=(x,n=1)=>(x>=0.5*Math.pow(10,-n)?"+":"")+num(x,n);
+const pct=(x,n=1)=>num(x,n)+"%";
+const avg=x=>x.reduce((a,v)=>a+v,0)/x.length;
+const choose=(el,keys,title)=>{el.textContent="";for(const k of keys)el.add(new Option(title(k),k));};
+%%SCRIPTS%%
+// Keep wide tables navigable when their containing section changes width or opens.
+(()=>{
+ const resize = new ResizeObserver(items=>items.forEach(({target})=>{
+   const box=target.closest(".scroll");
+   if(!box)return;
+   const wide=box.clientWidth>0 && box.scrollWidth>box.clientWidth+2;
+   box.tabIndex=wide?0:-1;
+   box.classList.toggle("wide",wide);
+   box.classList.toggle("more",wide && box.scrollWidth>box.clientWidth+box.scrollLeft+2);
+ }));
+ document.querySelectorAll(".scroll").forEach(box=>{
+   const grid=box.querySelector("table");
+   if(!grid)return;
+   const title=grid.caption||box.parentElement.querySelector("h3,h2");
+   box.setAttribute("aria-label",(title?title.textContent:"实验表格")+"，可横向滚动");
+   box.setAttribute("role","region");
+   box.addEventListener("scroll",()=>box.classList.toggle("more",box.scrollWidth>box.clientWidth+box.scrollLeft+2),{passive:true});
+   resize.observe(box);
+   resize.observe(grid);
+ });
+})();
+</script>
+</body>
+</html>

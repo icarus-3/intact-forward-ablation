@@ -1,0 +1,199 @@
+{
+  "groups": [
+    {
+      "arm": "B",
+      "n": 16,
+      "native": 0,
+      "held": 0,
+      "closed": 1,
+      "contact_closed": 0,
+      "held_wilson": [
+        0,
+        19.36
+      ]
+    },
+    {
+      "arm": "D",
+      "n": 16,
+      "native": 0,
+      "held": 0,
+      "closed": 0,
+      "contact_closed": 0,
+      "held_wilson": [
+        0,
+        19.36
+      ]
+    },
+    {
+      "arm": "B_timed",
+      "n": 16,
+      "native": 10,
+      "held": 9,
+      "closed": 16,
+      "contact_closed": 12,
+      "held_wilson": [
+        33.18,
+        76.9
+      ]
+    },
+    {
+      "arm": "D_timed",
+      "n": 16,
+      "native": 14,
+      "held": 7,
+      "closed": 16,
+      "contact_closed": 15,
+      "held_wilson": [
+        23.1,
+        66.82
+      ]
+    },
+    {
+      "arm": "mean_timed",
+      "n": 16,
+      "native": 5,
+      "held": 4,
+      "closed": 16,
+      "contact_closed": 10,
+      "held_wilson": [
+        10.18,
+        49.5
+      ]
+    },
+    {
+      "arm": "ACT",
+      "n": 16,
+      "native": 16,
+      "held": 16,
+      "closed": 16,
+      "contact_closed": 16,
+      "held_wilson": [
+        80.64,
+        100
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "first": "B_timed",
+      "other": "B",
+      "metric": "held",
+      "n": 16,
+      "first_only": 9,
+      "other_only": 0,
+      "diff_pp": 56.25,
+      "mcnemar": 0.00390625
+    },
+    {
+      "first": "B_timed",
+      "other": "B",
+      "metric": "native",
+      "n": 16,
+      "first_only": 10,
+      "other_only": 0,
+      "diff_pp": 62.5,
+      "mcnemar": 0.001953125
+    },
+    {
+      "first": "D_timed",
+      "other": "D",
+      "metric": "held",
+      "n": 16,
+      "first_only": 7,
+      "other_only": 0,
+      "diff_pp": 43.75,
+      "mcnemar": 0.015625
+    },
+    {
+      "first": "D_timed",
+      "other": "D",
+      "metric": "native",
+      "n": 16,
+      "first_only": 14,
+      "other_only": 0,
+      "diff_pp": 87.5,
+      "mcnemar": 0.0001220703125
+    },
+    {
+      "first": "B_timed",
+      "other": "mean_timed",
+      "metric": "held",
+      "n": 16,
+      "first_only": 6,
+      "other_only": 1,
+      "diff_pp": 31.25,
+      "mcnemar": 0.125
+    },
+    {
+      "first": "B_timed",
+      "other": "mean_timed",
+      "metric": "native",
+      "n": 16,
+      "first_only": 6,
+      "other_only": 1,
+      "diff_pp": 31.25,
+      "mcnemar": 0.125
+    },
+    {
+      "first": "D_timed",
+      "other": "mean_timed",
+      "metric": "held",
+      "n": 16,
+      "first_only": 3,
+      "other_only": 0,
+      "diff_pp": 18.75,
+      "mcnemar": 0.25
+    },
+    {
+      "first": "D_timed",
+      "other": "mean_timed",
+      "metric": "native",
+      "n": 16,
+      "first_only": 9,
+      "other_only": 0,
+      "diff_pp": 56.25,
+      "mcnemar": 0.00390625
+    },
+    {
+      "first": "D_timed",
+      "other": "B_timed",
+      "metric": "held",
+      "n": 16,
+      "first_only": 3,
+      "other_only": 5,
+      "diff_pp": -12.5,
+      "mcnemar": 0.7265625
+    },
+    {
+      "first": "D_timed",
+      "other": "B_timed",
+      "metric": "native",
+      "n": 16,
+      "first_only": 5,
+      "other_only": 1,
+      "diff_pp": 25.0,
+      "mcnemar": 0.21875
+    }
+  ],
+  "threshold": 71,
+  "scenes": [
+    475200,
+    475201,
+    475202,
+    475203,
+    475204,
+    475205,
+    475206,
+    475207,
+    475208,
+    475209,
+    475210,
+    475211,
+    475212,
+    475213,
+    475214,
+    475215
+  ],
+  "matched_checks": 96,
+  "plan": "d9b9b42d37e24b43c6386f8da6c424b8b1898138226d6bd51b5a2da618c6c742"
+}

@@ -1,0 +1,44 @@
+{
+  "controls": [
+    {
+      "index": 0,
+      "n_actions": 119,
+      "identical_rgb": 25,
+      "maximum_error": 0.0
+    },
+    {
+      "index": 6,
+      "n_actions": 114,
+      "identical_rgb": 24,
+      "maximum_error": 0.0
+    }
+  ],
+  "adjust_bottle": {
+    "task": "adjust_bottle",
+    "available": 50,
+    "used": 39,
+    "successful": 49,
+    "diagnostic_success": 10,
+    "windows": 3223,
+    "frames": 4588,
+    "loo_goal_matches": 39,
+    "max_area_resize_error": 0.5000000000042917,
+    "distinct_seeds": 50,
+    "max_topp_error": 9.999999747378752e-06,
+    "successful_train_with_grasp": 39
+  },
+  "grab_roller": {
+    "task": "grab_roller",
+    "available": 50,
+    "used": 40,
+    "successful": 50,
+    "diagnostic_success": 10,
+    "windows": 2116,
+    "frames": 3516,
+    "loo_goal_matches": 40,
+    "max_area_resize_error": 0.5000000000045759,
+    "distinct_seeds": 50,
+    "max_topp_error": 0.0007785558700561523,
+    "successful_train_with_grasp": 40
+  }
+}

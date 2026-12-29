@@ -1,0 +1,1056 @@
+{
+  "task": "adjust_bottle",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "n": 50,
+  "paired_trials": 300,
+  "decisions": 24000,
+  "actions": 120000,
+  "tested": "no_current_rgb_after_reset",
+  "first_block_verified": true,
+  "metrics": {
+    "success": {
+      "live": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.6666666666666666,
+            "lo": 0.0,
+            "hi": 2.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              2.0
+            ],
+            "pos": 1,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 2.0,
+            "sd": 1.1547005383792517,
+            "omit_min": 0.0,
+            "omit_max": 1.0,
+            "hits": [
+              0,
+              0,
+              1
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": -0.6666666666666666,
+            "lo": -2.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "pos": 0,
+            "neg": 1,
+            "minimum": -2.0,
+            "maximum": 0.0,
+            "sd": 1.1547005383792517,
+            "omit_min": -1.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              1
+            ],
+            "positive_groups": 0,
+            "negative_groups": 1,
+            "min_group": -33.33333333333333,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "still": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "updates": {
+        "B": {
+          "mean": 0.6666666666666666,
+          "lo": 0.0,
+          "hi": 2.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "pos": 1,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 2.0,
+          "sd": 1.1547005383792517,
+          "omit_min": 0.0,
+          "omit_max": 1.0,
+          "positive_scenes": 1,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            1
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D-B": {
+          "mean": -0.6666666666666666,
+          "lo": -2.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            -2.0
+          ],
+          "pos": 0,
+          "neg": 1,
+          "minimum": -2.0,
+          "maximum": 0.0,
+          "sd": 1.1547005383792517,
+          "omit_min": -1.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 1
+        }
+      },
+      "all_zero": false
+    },
+    "contact_closed": {
+      "live": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 2.6666666666666665,
+            "lo": 0.6666666666666665,
+            "hi": 5.333333333333332,
+            "by_seed": [
+              0.0,
+              0.0,
+              8.0
+            ],
+            "pos": 1,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 8.0,
+            "sd": 4.618802153517007,
+            "omit_min": 0.0,
+            "omit_max": 4.0,
+            "hits": [
+              0,
+              0,
+              4
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": -2.6666666666666665,
+            "lo": -5.333333333333332,
+            "hi": -0.6666666666666665,
+            "by_seed": [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            "pos": 0,
+            "neg": 1,
+            "minimum": -8.0,
+            "maximum": 0.0,
+            "sd": 4.618802153517007,
+            "omit_min": -4.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              4
+            ],
+            "positive_groups": 0,
+            "negative_groups": 4,
+            "min_group": -33.33333333333333,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "still": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "updates": {
+        "B": {
+          "mean": 2.6666666666666665,
+          "lo": 0.6666666666666665,
+          "hi": 5.333333333333332,
+          "by_seed": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "pos": 1,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 8.0,
+          "sd": 4.618802153517007,
+          "omit_min": 0.0,
+          "omit_max": 4.0,
+          "positive_scenes": 4,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            4
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D-B": {
+          "mean": -2.6666666666666665,
+          "lo": -5.333333333333332,
+          "hi": -0.6666666666666665,
+          "by_seed": [
+            0.0,
+            0.0,
+            -8.0
+          ],
+          "pos": 0,
+          "neg": 1,
+          "minimum": -8.0,
+          "maximum": 0.0,
+          "sd": 4.618802153517007,
+          "omit_min": -4.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 4
+        }
+      },
+      "all_zero": false
+    },
+    "grasp": {
+      "live": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "still": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "updates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0
+        }
+      },
+      "all_zero": true
+    },
+    "sustained": {
+      "live": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "still": {
+        "n": 50,
+        "clusters": 50,
+        "seeds": [
+          3072,
+          3073,
+          3074
+        ],
+        "rates": {
+          "B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          },
+          "D": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "hits": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "effects": {
+          "D-B": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "by_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos": 0,
+            "neg": 0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "sd": 0.0,
+            "omit_min": 0.0,
+            "omit_max": 0.0,
+            "gains": [
+              0,
+              0,
+              0
+            ],
+            "drops": [
+              0,
+              0,
+              0
+            ],
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "min_group": 0.0,
+            "max_group": 0.0
+          }
+        },
+        "recovery": {}
+      },
+      "updates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0,
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "drops": [
+            0,
+            0,
+            0
+          ]
+        },
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "sd": 0.0,
+          "omit_min": 0.0,
+          "omit_max": 0.0,
+          "positive_scenes": 0,
+          "negative_scenes": 0
+        }
+      },
+      "all_zero": true
+    }
+  }
+}

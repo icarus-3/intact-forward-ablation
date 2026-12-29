@@ -1,0 +1,11 @@
+﻿first,other,metric,n,first_only,other_only,diff_pp,mcnemar
+B_timed,B,held,16,9,0,56.25,0.00390625
+B_timed,B,native,16,10,0,62.5,0.001953125
+D_timed,D,held,16,7,0,43.75,0.015625
+D_timed,D,native,16,14,0,87.5,0.0001220703125
+B_timed,mean_timed,held,16,6,1,31.25,0.125
+B_timed,mean_timed,native,16,6,1,31.25,0.125
+D_timed,mean_timed,held,16,3,0,18.75,0.25
+D_timed,mean_timed,native,16,9,0,56.25,0.00390625
+D_timed,B_timed,held,16,3,5,-12.5,0.7265625
+D_timed,B_timed,native,16,5,1,25.0,0.21875

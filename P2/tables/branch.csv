@@ -1,0 +1,4 @@
+﻿kind,n,parent,only_mix,only_clean,clean_strict,clean_native,clean_held,clean_open_then_close,clean_reacquired,clean_probe_n,clean_probe_median_rad,mix_strict,mix_native,mix_held,mix_open_then_close,mix_reacquired,mix_probe_n,mix_probe_median_rad
+move,16,10,3,2,9,9,9,16,9,16,0.014899160712957382,10,10,10,14,12,16,0.025280223228037357
+bump,9,8,0,5,8,8,8,9,8,9,0.004604772198945284,3,3,3,9,8,9,0.004277949687093496
+slip,10,0,0,0,0,0,0,0,1,6,0.003619525348767638,0,0,0,0,1,6,0.005691098980605602

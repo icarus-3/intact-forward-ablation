@@ -1,0 +1,8 @@
+﻿condition,n,grip,contact,both,native,held,policy_outputs
+teacher,8,8,8,8,8,8,0
+B_free,8,0,8,5,0,0,192
+D_free,8,0,8,5,0,0,192
+B_expert_fingers,8,8,8,8,7,6,152
+D_expert_fingers,8,8,8,5,7,4,155
+B_expert_arms,8,0,6,0,0,0,192
+D_expert_arms,8,0,8,8,0,0,192

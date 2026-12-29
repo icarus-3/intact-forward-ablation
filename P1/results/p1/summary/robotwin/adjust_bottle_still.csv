@@ -1,0 +1,13 @@
+﻿task,metric,contrast,live,first_only,live_minus_first,lower,upper,all_zero,3072,3073,3074
+adjust_bottle,success,B,0.6666666666666666,0.0,0.6666666666666666,0.0,2.0,False,0.0,0.0,2.0
+adjust_bottle,success,D,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,success,D-B,-0.6666666666666666,0.0,-0.6666666666666666,-2.0,0.0,False,0.0,0.0,-2.0
+adjust_bottle,contact_closed,B,2.6666666666666665,0.0,2.6666666666666665,0.6666666666666665,5.333333333333332,False,0.0,0.0,8.0
+adjust_bottle,contact_closed,D,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,contact_closed,D-B,-2.6666666666666665,0.0,-2.6666666666666665,-5.333333333333332,-0.6666666666666665,False,0.0,0.0,-8.0
+adjust_bottle,grasp,B,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,grasp,D,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,grasp,D-B,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,sustained,B,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,sustained,D,0.0,0.0,0.0,,,True,0.0,0.0,0.0
+adjust_bottle,sustained,D-B,0.0,0.0,0.0,,,True,0.0,0.0,0.0

@@ -1,0 +1,217 @@
+{
+  "task": "adjust_bottle",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "summary": {
+    "expert": {
+      "episodes": 39,
+      "success": 39,
+      "median_min_open": 0.0,
+      "contact": {
+        "count": 39,
+        "median": 45.0,
+        "first_quartile": 44.0,
+        "last_quartile": 46.0
+      },
+      "close": {
+        "count": 39,
+        "median": 66.0,
+        "first_quartile": 65.0,
+        "last_quartile": 68.0
+      },
+      "contact_closed": {
+        "count": 39,
+        "median": 66.0,
+        "first_quartile": 65.0,
+        "last_quartile": 68.0
+      }
+    },
+    "B3072": {
+      "episodes": 50,
+      "success": 0,
+      "median_min_open": 0.5273109674453735,
+      "contact": {
+        "count": 46,
+        "median": 36.5,
+        "first_quartile": 35.0,
+        "last_quartile": 40.0
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    },
+    "B3073": {
+      "episodes": 50,
+      "success": 0,
+      "median_min_open": 0.5535381138324738,
+      "contact": {
+        "count": 44,
+        "median": 40.0,
+        "first_quartile": 35.0,
+        "last_quartile": 48.25
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    },
+    "B3074": {
+      "episodes": 50,
+      "success": 1,
+      "median_min_open": 0.5298663377761841,
+      "contact": {
+        "count": 47,
+        "median": 39.0,
+        "first_quartile": 35.0,
+        "last_quartile": 43.0
+      },
+      "close": {
+        "count": 7,
+        "median": 129.0,
+        "first_quartile": 84.0,
+        "last_quartile": 168.5
+      },
+      "contact_closed": {
+        "count": 4,
+        "median": 109.0,
+        "first_quartile": 86.5,
+        "last_quartile": 145.0
+      }
+    },
+    "B": {
+      "episodes": 150,
+      "success": 1,
+      "median_min_open": 0.5368589758872986,
+      "contact": {
+        "count": 137,
+        "median": 39.0,
+        "first_quartile": 35.0,
+        "last_quartile": 43.0
+      },
+      "close": {
+        "count": 7,
+        "median": 129.0,
+        "first_quartile": 84.0,
+        "last_quartile": 168.5
+      },
+      "contact_closed": {
+        "count": 4,
+        "median": 109.0,
+        "first_quartile": 86.5,
+        "last_quartile": 145.0
+      }
+    },
+    "D3072": {
+      "episodes": 50,
+      "success": 0,
+      "median_min_open": 0.6184661090373993,
+      "contact": {
+        "count": 50,
+        "median": 25.0,
+        "first_quartile": 23.0,
+        "last_quartile": 39.0
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    },
+    "D3073": {
+      "episodes": 50,
+      "success": 0,
+      "median_min_open": 0.5768130123615265,
+      "contact": {
+        "count": 46,
+        "median": 34.0,
+        "first_quartile": 28.25,
+        "last_quartile": 40.0
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    },
+    "D3074": {
+      "episodes": 50,
+      "success": 0,
+      "median_min_open": 0.6026915311813354,
+      "contact": {
+        "count": 50,
+        "median": 28.0,
+        "first_quartile": 26.0,
+        "last_quartile": 38.0
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    },
+    "D": {
+      "episodes": 150,
+      "success": 0,
+      "median_min_open": 0.5792734920978546,
+      "contact": {
+        "count": 146,
+        "median": 29.0,
+        "first_quartile": 26.0,
+        "last_quartile": 39.0
+      },
+      "close": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      },
+      "contact_closed": {
+        "count": 0,
+        "median": null,
+        "first_quartile": null,
+        "last_quartile": null
+      }
+    }
+  }
+}

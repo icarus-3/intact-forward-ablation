@@ -1,0 +1,12 @@
+<div class="panel playback" id="robot-view">
+<div class="heading"><h3>从主相机看真实的仿真轨迹</h3><label class="select">案例 <select id="robot-pick"></select></label></div>
+<div class="frames">
+<div class="frame"><label><select id="arm-l" aria-label="左侧控制器"></select></label>
+<img id="arm-l-frame" alt="左侧策略的头部相机观测" width="224" height="224"><div id="arm-l-label"></div></div>
+<div class="frame"><label><select id="arm-r" aria-label="右侧控制器"></select></label>
+<img id="arm-r-frame" alt="右侧策略的头部相机观测" width="224" height="224"><div id="arm-r-label"></div></div>
+<div class="frame"><b>共用目标图</b><img id="arm-goal" alt="训练集目标示例" width="224" height="224"><div id="arm-goal-name"></div></div>
+</div>
+<div class="control"><button id="arm-play">重播</button><input type="range" aria-label="选择回放指令位置" id="arm-range" value="0" min="0" max="80" step="1"><span id="arm-time"></span></div>
+<p class="mini" id="arm-case"></p>
+</div>

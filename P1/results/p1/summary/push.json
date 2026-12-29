@@ -1,0 +1,1752 @@
+{
+  "totals": {
+    "tests": 174,
+    "trials": 228636,
+    "blocks": 1962453,
+    "actions": 9681985,
+    "max_replay_error": 0.0,
+    "prediction_calls": 0
+  },
+  "summary": [
+    {
+      "seed": 3072,
+      "label": "A",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 383,
+      "blocks": 16248,
+      "commands": 80488,
+      "model": "06c028b88dfd7f0d3ebe602929a2e4b5b7c2ac4b8a3e5b2cea0fc3b6166731ea"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 639,
+      "blocks": 14921,
+      "commands": 73289,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 392,
+      "blocks": 16437,
+      "commands": 81404,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 65,
+      "blocks": 5775,
+      "commands": 28761,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "short",
+      "n": 600,
+      "hits": 39,
+      "blocks": 5892,
+      "commands": 29382,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 64,
+      "blocks": 5811,
+      "commands": 28920,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 189,
+      "blocks": 17681,
+      "commands": 88077,
+      "model": "0e808c9df02987b1a16155e39a46ce6af6195660aa1e701d38119e06a1aa94db"
+    },
+    {
+      "seed": 3072,
+      "label": "C",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 935,
+      "blocks": 13704,
+      "commands": 66578,
+      "model": "c4e6ed786d3a497760f3dbf752f9214b067cd7b32e83228cdc2371d07207d980"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1305,
+      "blocks": 11155,
+      "commands": 53315,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 906,
+      "blocks": 13701,
+      "commands": 66856,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 322,
+      "blocks": 4406,
+      "commands": 21432,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "short",
+      "n": 600,
+      "hits": 331,
+      "blocks": 4373,
+      "commands": 21272,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 369,
+      "blocks": 4244,
+      "commands": 20527,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 564,
+      "blocks": 16751,
+      "commands": 82710,
+      "model": "92f945f65e65b1534a25f8fa853a6164cd71cac7a82bf19ca1bbc944a3257bc9"
+    },
+    {
+      "seed": 3072,
+      "label": "E",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1220,
+      "blocks": 11612,
+      "commands": 55866,
+      "model": "4b6849831103450d404a7ddea92c4fd333d3dee692daa5ad0c13c732909ac682"
+    },
+    {
+      "seed": 3072,
+      "label": "E",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 979,
+      "blocks": 13234,
+      "commands": 64375,
+      "model": "4b6849831103450d404a7ddea92c4fd333d3dee692daa5ad0c13c732909ac682"
+    },
+    {
+      "seed": 3072,
+      "label": "E",
+      "condition": "far",
+      "n": 1818,
+      "hits": 525,
+      "blocks": 16874,
+      "commands": 83360,
+      "model": "4b6849831103450d404a7ddea92c4fd333d3dee692daa5ad0c13c732909ac682"
+    },
+    {
+      "seed": 3072,
+      "label": "F",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 348,
+      "blocks": 16487,
+      "commands": 81731,
+      "model": "c5e797a45436a8a7226b09b0a775fc56a0b66cb63afb0badaedf3033266786ed"
+    },
+    {
+      "seed": 3072,
+      "label": "G",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 680,
+      "blocks": 14685,
+      "commands": 72023,
+      "model": "a6d72bf0cc1182f9943e7662319aa0eb0d2b4d069d996d597ee1eb926148ef49"
+    },
+    {
+      "seed": 3072,
+      "label": "H",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 914,
+      "blocks": 13587,
+      "commands": 66167,
+      "model": "317be365b34bc3ee137d4937e378c5337a8e67e6dd7d826613068e4fc8ab8480"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 640,
+      "blocks": 14996,
+      "commands": 73610,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 431,
+      "blocks": 16107,
+      "commands": 79657,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 96,
+      "blocks": 5668,
+      "commands": 28134,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "short",
+      "n": 600,
+      "hits": 83,
+      "blocks": 5714,
+      "commands": 28393,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 81,
+      "blocks": 5718,
+      "commands": 28448,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 216,
+      "blocks": 17569,
+      "commands": 87436,
+      "model": "6997ff910d393498b4a893229032f59cd321d7d252d6c9c5bef0a02f40c3c277"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1383,
+      "blocks": 10540,
+      "commands": 50248,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 1089,
+      "blocks": 12336,
+      "commands": 59637,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 344,
+      "blocks": 4293,
+      "commands": 20804,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "short",
+      "n": 600,
+      "hits": 358,
+      "blocks": 4248,
+      "commands": 20514,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 368,
+      "blocks": 4144,
+      "commands": 20012,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 632,
+      "blocks": 16542,
+      "commands": 81614,
+      "model": "69b1a8f5edb06f53624c18d36200b04929f0e18c057651d71161f1e9f1202116"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_h_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 776,
+      "blocks": 14203,
+      "commands": 69404,
+      "model": "986405418a556d40e6608f18450455161729fee0374a27fdb3a36d9e0bbbe5e3"
+    },
+    {
+      "seed": 3072,
+      "label": "frozen_h_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1346,
+      "blocks": 10894,
+      "commands": 51978,
+      "model": "d070e0e35f949835a986a0430e5cad113739ad085a2843ab8275b0df334faa44"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 45,
+      "blocks": 17936,
+      "commands": 89597,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 42,
+      "blocks": 17934,
+      "commands": 89583,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "standard",
+      "n": 600,
+      "hits": 18,
+      "blocks": 5924,
+      "commands": 29584,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "short",
+      "n": 600,
+      "hits": 7,
+      "blocks": 5967,
+      "commands": 29825,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 11,
+      "blocks": 5952,
+      "commands": 29740,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "BD",
+      "condition": "far",
+      "n": 1818,
+      "hits": 2,
+      "blocks": 18173,
+      "commands": 90858,
+      "model": "9afed15a242b39c4d96c4d65816d102a5721dcbc0d99e757de40588b1fd0fa64"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 61,
+      "blocks": 17808,
+      "commands": 88906,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 18,
+      "blocks": 18064,
+      "commands": 90284,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "standard",
+      "n": 600,
+      "hits": 4,
+      "blocks": 5989,
+      "commands": 29937,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "short",
+      "n": 600,
+      "hits": 4,
+      "blocks": 5990,
+      "commands": 29941,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 14,
+      "blocks": 5965,
+      "commands": 29797,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "DB",
+      "condition": "far",
+      "n": 1818,
+      "hits": 9,
+      "blocks": 18126,
+      "commands": 90616,
+      "model": "3ccb12cc751343237b628f8b7364d6d0fd0c07e631b402d2f41102e7b0122556"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 478,
+      "blocks": 15784,
+      "commands": 78046,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 311,
+      "blocks": 16685,
+      "commands": 82852,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 125,
+      "blocks": 5563,
+      "commands": 27580,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 124,
+      "blocks": 5567,
+      "commands": 27548,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 110,
+      "blocks": 5571,
+      "commands": 27674,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "BD_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 169,
+      "blocks": 17607,
+      "commands": 87748,
+      "model": "bee221f336d802282153e351d2d64ef7d5c2a9ed596634dbd84a01913dd533d3"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 438,
+      "blocks": 16218,
+      "commands": 80249,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 295,
+      "blocks": 17009,
+      "commands": 84500,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 43,
+      "blocks": 5856,
+      "commands": 29198,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 22,
+      "blocks": 5932,
+      "commands": 29627,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 36,
+      "blocks": 5885,
+      "commands": 29348,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3072,
+      "label": "DB_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 80,
+      "blocks": 17946,
+      "commands": 89579,
+      "model": "7b5ce63a62ef5b10f9e1c9c51073cc9adeb3099a9761b384e3da4e30f7a1321a"
+    },
+    {
+      "seed": 3073,
+      "label": "A",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 379,
+      "blocks": 16312,
+      "commands": 80743,
+      "model": "3a5dbc649f844f36338fcadc996204c48a56149d20430f616e3dca5f31eb57f1"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 771,
+      "blocks": 14221,
+      "commands": 69591,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 468,
+      "blocks": 15901,
+      "commands": 78589,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 117,
+      "blocks": 5572,
+      "commands": 27632,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "short",
+      "n": 600,
+      "hits": 106,
+      "blocks": 5643,
+      "commands": 28009,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 137,
+      "blocks": 5500,
+      "commands": 27228,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 241,
+      "blocks": 17564,
+      "commands": 87346,
+      "model": "11a402b685c3dd3c41cfdbfd217313c36d6dd070b2ac0ebf19fd788ae36d6492"
+    },
+    {
+      "seed": 3073,
+      "label": "C",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 922,
+      "blocks": 13505,
+      "commands": 65725,
+      "model": "448ad6fe52108a38d3f4f8eaf978a91920ff996fbee74c3a81cdf10f9b89d6d2"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1250,
+      "blocks": 11371,
+      "commands": 54665,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 975,
+      "blocks": 13238,
+      "commands": 64344,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 338,
+      "blocks": 4571,
+      "commands": 22214,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "short",
+      "n": 600,
+      "hits": 356,
+      "blocks": 4496,
+      "commands": 21791,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 381,
+      "blocks": 4415,
+      "commands": 21361,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 542,
+      "blocks": 16793,
+      "commands": 83043,
+      "model": "68369d0e0d8996010ce6c653e532f5c7ecd9116644ed8bf92d399ed415c15189"
+    },
+    {
+      "seed": 3073,
+      "label": "E",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1234,
+      "blocks": 11635,
+      "commands": 55905,
+      "model": "363bacca7d52e9869684bfb322191ce3b2ada4ab9f5a0df7c3c7657f5f1a7976"
+    },
+    {
+      "seed": 3073,
+      "label": "E",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 919,
+      "blocks": 13484,
+      "commands": 65649,
+      "model": "363bacca7d52e9869684bfb322191ce3b2ada4ab9f5a0df7c3c7657f5f1a7976"
+    },
+    {
+      "seed": 3073,
+      "label": "E",
+      "condition": "far",
+      "n": 1818,
+      "hits": 542,
+      "blocks": 16723,
+      "commands": 82650,
+      "model": "363bacca7d52e9869684bfb322191ce3b2ada4ab9f5a0df7c3c7657f5f1a7976"
+    },
+    {
+      "seed": 3073,
+      "label": "F",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 344,
+      "blocks": 16455,
+      "commands": 81606,
+      "model": "996bea75a08122236d75cdbb3cec6597f3ef5acc7382a60a7be2f7f6e6c8df75"
+    },
+    {
+      "seed": 3073,
+      "label": "G",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 530,
+      "blocks": 15567,
+      "commands": 76726,
+      "model": "9b1e8b500a8e0aa24214b18b401a0136b40e988b37b73cc1ea893207dde7c709"
+    },
+    {
+      "seed": 3073,
+      "label": "H",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 879,
+      "blocks": 13858,
+      "commands": 67560,
+      "model": "4145a1f2d9e6a42060c446a2e4d6553736c58c5f261aa614476e649ae8e8f094"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 893,
+      "blocks": 13396,
+      "commands": 65195,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 607,
+      "blocks": 15049,
+      "commands": 74029,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 148,
+      "blocks": 5466,
+      "commands": 27035,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "short",
+      "n": 600,
+      "hits": 138,
+      "blocks": 5502,
+      "commands": 27232,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 164,
+      "blocks": 5424,
+      "commands": 26776,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 296,
+      "blocks": 17393,
+      "commands": 86401,
+      "model": "e4d43e0e399cb3d7f33025b08fb6b17a82be94bce8f4a009eececb4ccec0ee57"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1353,
+      "blocks": 10817,
+      "commands": 51670,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 1154,
+      "blocks": 12215,
+      "commands": 59098,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 350,
+      "blocks": 4397,
+      "commands": 21366,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "short",
+      "n": 600,
+      "hits": 338,
+      "blocks": 4463,
+      "commands": 21712,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 387,
+      "blocks": 4196,
+      "commands": 20248,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 560,
+      "blocks": 16647,
+      "commands": 82281,
+      "model": "adf39d4cc34252daaa017f6129a940de12a1ff1aa13b4b5a0710523a297b7cd4"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_h_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 928,
+      "blocks": 13192,
+      "commands": 64123,
+      "model": "c93868f5746c56f5e7303716bf34be3ca138411ba5de283bc5afd8a230ea2a4b"
+    },
+    {
+      "seed": 3073,
+      "label": "frozen_h_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1310,
+      "blocks": 10859,
+      "commands": 51825,
+      "model": "abd030dcc25c51e59e6ec95e71984b527b693d8ecd910f63cb9c807539c82829"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 65,
+      "blocks": 17863,
+      "commands": 89177,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 47,
+      "blocks": 17965,
+      "commands": 89712,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "standard",
+      "n": 600,
+      "hits": 14,
+      "blocks": 5940,
+      "commands": 29680,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "short",
+      "n": 600,
+      "hits": 16,
+      "blocks": 5928,
+      "commands": 29607,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 22,
+      "blocks": 5929,
+      "commands": 29594,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "BD",
+      "condition": "far",
+      "n": 1818,
+      "hits": 15,
+      "blocks": 18107,
+      "commands": 90507,
+      "model": "225919770e09961a7f94e4643d3290fd70aaa8aa49c8163971e199918dacb446"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 47,
+      "blocks": 17934,
+      "commands": 89581,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 29,
+      "blocks": 18027,
+      "commands": 90080,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "standard",
+      "n": 600,
+      "hits": 7,
+      "blocks": 5984,
+      "commands": 29906,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "short",
+      "n": 600,
+      "hits": 10,
+      "blocks": 5979,
+      "commands": 29879,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 9,
+      "blocks": 5972,
+      "commands": 29848,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "DB",
+      "condition": "far",
+      "n": 1818,
+      "hits": 7,
+      "blocks": 18146,
+      "commands": 90715,
+      "model": "71833dfef1c9a69abf2a5619a7f7b83a8300f569d77b38c184a080e98a0086d8"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 773,
+      "blocks": 14423,
+      "commands": 70682,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 547,
+      "blocks": 15670,
+      "commands": 77304,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 171,
+      "blocks": 5366,
+      "commands": 26490,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 148,
+      "blocks": 5480,
+      "commands": 27143,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 164,
+      "blocks": 5408,
+      "commands": 26731,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "BD_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 241,
+      "blocks": 17442,
+      "commands": 86751,
+      "model": "dd8bebcb2e35b92ad1eaec8b8fda6f6175ad5364aa231ec604fdf04d849e8b6a"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 683,
+      "blocks": 14937,
+      "commands": 73333,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 521,
+      "blocks": 15849,
+      "commands": 78210,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 111,
+      "blocks": 5542,
+      "commands": 27515,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 88,
+      "blocks": 5647,
+      "commands": 28081,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 101,
+      "blocks": 5592,
+      "commands": 27757,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3073,
+      "label": "DB_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 163,
+      "blocks": 17637,
+      "commands": 87878,
+      "model": "7804fbae609305e8e6fef10ffebfb19b27e7256433d0d90e7ed189bf15856d24"
+    },
+    {
+      "seed": 3074,
+      "label": "A",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 337,
+      "blocks": 16487,
+      "commands": 81730,
+      "model": "e62ede0c884e1bd2c38b89f86f646c686bb9ef9460886c4814a5f98691e3eaa5"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 679,
+      "blocks": 14619,
+      "commands": 71713,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 442,
+      "blocks": 16097,
+      "commands": 79618,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 83,
+      "blocks": 5697,
+      "commands": 28332,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "short",
+      "n": 600,
+      "hits": 87,
+      "blocks": 5720,
+      "commands": 28440,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 105,
+      "blocks": 5640,
+      "commands": 28005,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 237,
+      "blocks": 17554,
+      "commands": 87325,
+      "model": "c02e7abcffc769e302d4786109562c428a71f77845bfd8f7b536dcd6b6c64fce"
+    },
+    {
+      "seed": 3074,
+      "label": "C",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 982,
+      "blocks": 13454,
+      "commands": 65270,
+      "model": "04320b6183b5f2d65ab3d7831ee138f01a438dea138e5e00b1aafe216036b933"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1234,
+      "blocks": 11537,
+      "commands": 55470,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 934,
+      "blocks": 13468,
+      "commands": 65563,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 342,
+      "blocks": 4435,
+      "commands": 21534,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "short",
+      "n": 600,
+      "hits": 333,
+      "blocks": 4521,
+      "commands": 21998,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 392,
+      "blocks": 4303,
+      "commands": 20765,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 540,
+      "blocks": 16823,
+      "commands": 83129,
+      "model": "ca688cbc1cd29fd3915eaf04c4246207f426451a8710eec577606e9883ff127c"
+    },
+    {
+      "seed": 3074,
+      "label": "E",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1177,
+      "blocks": 11701,
+      "commands": 56156,
+      "model": "0bf85d70fded3130f86f2e3979fe53d8009ba8c9a46c264b5bae5c8e9deee7f9"
+    },
+    {
+      "seed": 3074,
+      "label": "E",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 915,
+      "blocks": 13567,
+      "commands": 66094,
+      "model": "0bf85d70fded3130f86f2e3979fe53d8009ba8c9a46c264b5bae5c8e9deee7f9"
+    },
+    {
+      "seed": 3074,
+      "label": "E",
+      "condition": "far",
+      "n": 1818,
+      "hits": 465,
+      "blocks": 17011,
+      "commands": 84251,
+      "model": "0bf85d70fded3130f86f2e3979fe53d8009ba8c9a46c264b5bae5c8e9deee7f9"
+    },
+    {
+      "seed": 3074,
+      "label": "F",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 357,
+      "blocks": 16458,
+      "commands": 81558,
+      "model": "787dd7379303e03c8ee421a69df91f05d313188cc845f200541c3285a02c6355"
+    },
+    {
+      "seed": 3074,
+      "label": "G",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 587,
+      "blocks": 15208,
+      "commands": 74880,
+      "model": "66de29bd7866c548695cb8b6adbce2f36bbee48ab685bc04a8d6aa8021812d3a"
+    },
+    {
+      "seed": 3074,
+      "label": "H",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 900,
+      "blocks": 13669,
+      "commands": 66502,
+      "model": "382e7ba30645d78d878ee21544a71e1fdf9d5a6406557b2b0039eed60f0f6ed0"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 806,
+      "blocks": 13932,
+      "commands": 68067,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 552,
+      "blocks": 15394,
+      "commands": 75896,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "standard",
+      "n": 600,
+      "hits": 114,
+      "blocks": 5573,
+      "commands": 27634,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "short",
+      "n": 600,
+      "hits": 137,
+      "blocks": 5547,
+      "commands": 27476,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 158,
+      "blocks": 5504,
+      "commands": 27209,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_B",
+      "condition": "far",
+      "n": 1818,
+      "hits": 270,
+      "blocks": 17469,
+      "commands": 86800,
+      "model": "ab645edafe36c4aef9b6cd5e67298a692ad409b562392e30a21dd5ed20eb0a1b"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1345,
+      "blocks": 10742,
+      "commands": 51220,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 1018,
+      "blocks": 12776,
+      "commands": 61992,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "standard",
+      "n": 600,
+      "hits": 348,
+      "blocks": 4307,
+      "commands": 20888,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "short",
+      "n": 600,
+      "hits": 372,
+      "blocks": 4174,
+      "commands": 20177,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 394,
+      "blocks": 4089,
+      "commands": 19760,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_D",
+      "condition": "far",
+      "n": 1818,
+      "hits": 607,
+      "blocks": 16535,
+      "commands": 81666,
+      "model": "46f7e3069f29349c0948d1c278f785d8066ff7107365297d198eb2c3200c209c"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_h_B",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 856,
+      "blocks": 13495,
+      "commands": 65799,
+      "model": "4cdef9d0ffeccaa6a56da883de27c537f33f21fe36a7640f24f565f40dfbf006"
+    },
+    {
+      "seed": 3074,
+      "label": "frozen_h_D",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 1318,
+      "blocks": 11056,
+      "commands": 52875,
+      "model": "d128b4c65c452f3a01d290efb446a54ac7b0f483a6ee3105740fa4e1d451aa1f"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 54,
+      "blocks": 17862,
+      "commands": 89210,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 27,
+      "blocks": 18020,
+      "commands": 90035,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "standard",
+      "n": 600,
+      "hits": 10,
+      "blocks": 5958,
+      "commands": 29772,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "short",
+      "n": 600,
+      "hits": 23,
+      "blocks": 5911,
+      "commands": 29510,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 13,
+      "blocks": 5941,
+      "commands": 29676,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "BD",
+      "condition": "far",
+      "n": 1818,
+      "hits": 11,
+      "blocks": 18126,
+      "commands": 90597,
+      "model": "aa77ecfb1e9abae85c08d65f395b66b0de67af6247667b49c3da885f5f068e69"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 54,
+      "blocks": 17905,
+      "commands": 89420,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 30,
+      "blocks": 18059,
+      "commands": 90231,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "standard",
+      "n": 600,
+      "hits": 7,
+      "blocks": 5983,
+      "commands": 29901,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "short",
+      "n": 600,
+      "hits": 8,
+      "blocks": 5975,
+      "commands": 29866,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 8,
+      "blocks": 5978,
+      "commands": 29876,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "DB",
+      "condition": "far",
+      "n": 1818,
+      "hits": 5,
+      "blocks": 18152,
+      "commands": 90746,
+      "model": "74044fede36b9c3f31b807217491899c2f6b0010aba602d807d45760f23e2d18"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 631,
+      "blocks": 15119,
+      "commands": 74316,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 443,
+      "blocks": 16059,
+      "commands": 79450,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 165,
+      "blocks": 5372,
+      "commands": 26550,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 161,
+      "blocks": 5441,
+      "commands": 26891,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 156,
+      "blocks": 5378,
+      "commands": 26584,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "BD_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 214,
+      "blocks": 17523,
+      "commands": 87189,
+      "model": "8a98adbb573ee1d4a024f840a26894d8837b5081886384bfb417c5b7e4be9709"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "novel",
+      "n": 1818,
+      "hits": 609,
+      "blocks": 15453,
+      "commands": 76090,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "cold",
+      "n": 1818,
+      "hits": 408,
+      "blocks": 16453,
+      "commands": 81432,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "standard",
+      "n": 600,
+      "hits": 91,
+      "blocks": 5661,
+      "commands": 28163,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "short",
+      "n": 600,
+      "hits": 73,
+      "blocks": 5721,
+      "commands": 28481,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "elbow",
+      "n": 600,
+      "hits": 86,
+      "blocks": 5663,
+      "commands": 28164,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    },
+    {
+      "seed": 3074,
+      "label": "DB_lin",
+      "condition": "far",
+      "n": 1818,
+      "hits": 184,
+      "blocks": 17570,
+      "commands": 87475,
+      "model": "05f93bcac341cfc10a491a6f46f89933f835c4d322ed85bdda9388df6ed4f075"
+    }
+  ]
+}

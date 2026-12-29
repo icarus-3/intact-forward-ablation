@@ -1,0 +1,50 @@
+{
+  "planning": {
+    "before": "fast",
+    "after": "short",
+    "success": [
+      258,
+      258
+    ],
+    "n": 300,
+    "pp": 0.0,
+    "gains": 0,
+    "losses": 0,
+    "actions_compared": 50,
+    "max_step_error": 0.0,
+    "inputs": [
+      "4f4ea645f85af2df2ae7c6bf7c41f9998dcdb46be1ccfbab8c6a35c3afd9d387",
+      "4f4ea645f85af2df2ae7c6bf7c41f9998dcdb46be1ccfbab8c6a35c3afd9d387",
+      "0817818eb7ed9f24caac07e18547507bea169d1309f00e16db4fc15c7e76a070",
+      "0817818eb7ed9f24caac07e18547507bea169d1309f00e16db4fc15c7e76a070",
+      "5e380874f277c2ac685bacd7e0f1bcad1bcf04eacf37dbd81f6128c006ba9efe",
+      "5e380874f277c2ac685bacd7e0f1bcad1bcf04eacf37dbd81f6128c006ba9efe"
+    ]
+  },
+  "frequency": {
+    "before": "group25",
+    "after": "group5",
+    "success": [
+      193,
+      216
+    ],
+    "n": 300,
+    "pp": 7.666666666666666,
+    "gains": 28,
+    "losses": 5,
+    "actions_compared": 5,
+    "max_step_error": 0.0,
+    "inputs": [
+      "8a6b844b201f36e0a6c1926404904a47983102040db1ef112a64a70351b895aa",
+      "7780f7394db2a6791e861132c200e000ab6dfbe70d899b4141ef3c6a28c21978",
+      "b418ba34f781f05ef479e5c8be2eed5f83cdbee41b781309a9e631b7b800acc4",
+      "413927e3d4bf1f8423ee453aa56906d66f88b7aeda505586c6cebabb925d7a41",
+      "9c1c12cf8e0371a38198d34e5656b637b164bb96e1c7d8e8800ae37e2076f50d",
+      "5e199f191a6de6e87cd4d7b65184ad9aa7d7b3f68f5285d201367485a83ed53c"
+    ]
+  },
+  "milliseconds": [
+    13.301140499999999,
+    5.154508
+  ]
+}

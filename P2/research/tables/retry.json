@@ -1,0 +1,309 @@
+{
+  "groups": [
+    {
+      "arm": "unchanged",
+      "kind": "clean",
+      "n": 16,
+      "native": 16,
+      "held": 14,
+      "triggered": 0,
+      "effective": 0,
+      "detected": 0,
+      "effective_detection": 0,
+      "strict": 0,
+      "grounded_retry": 0
+    },
+    {
+      "arm": "unchanged",
+      "kind": "slip",
+      "n": 16,
+      "native": 3,
+      "held": 2,
+      "triggered": 15,
+      "effective": 11,
+      "detected": 0,
+      "effective_detection": 0,
+      "strict": 0,
+      "grounded_retry": 0
+    },
+    {
+      "arm": "visual",
+      "kind": "clean",
+      "n": 16,
+      "native": 16,
+      "held": 14,
+      "triggered": 0,
+      "effective": 0,
+      "detected": 1,
+      "effective_detection": 0,
+      "strict": 0,
+      "grounded_retry": 0
+    },
+    {
+      "arm": "visual",
+      "kind": "slip",
+      "n": 16,
+      "native": 12,
+      "held": 10,
+      "triggered": 15,
+      "effective": 11,
+      "detected": 13,
+      "effective_detection": 9,
+      "strict": 5,
+      "grounded_retry": 5
+    },
+    {
+      "arm": "timer",
+      "kind": "clean",
+      "n": 16,
+      "native": 16,
+      "held": 14,
+      "triggered": 0,
+      "effective": 0,
+      "detected": 1,
+      "effective_detection": 0,
+      "strict": 0,
+      "grounded_retry": 0
+    },
+    {
+      "arm": "timer",
+      "kind": "slip",
+      "n": 16,
+      "native": 12,
+      "held": 10,
+      "triggered": 15,
+      "effective": 11,
+      "detected": 14,
+      "effective_detection": 10,
+      "strict": 5,
+      "grounded_retry": 5
+    }
+  ],
+  "matched": [
+    {
+      "seed": 550001,
+      "index": 1,
+      "unchanged": false,
+      "visual": true,
+      "timer": true,
+      "event": "534dd1a7c0e34bba241b26c4cd56522de49e22a048f883051bc9c2df353481e6"
+    },
+    {
+      "seed": 550002,
+      "index": 2,
+      "unchanged": false,
+      "visual": true,
+      "timer": true,
+      "event": "682ba4c582bf81c97b58b6d51e11fc18db24ca2f81e3107abc76ed6f102265df"
+    },
+    {
+      "seed": 550004,
+      "index": 4,
+      "unchanged": false,
+      "visual": true,
+      "timer": true,
+      "event": "425ec5a3fbd0640f217dae9f3205c2f8f3bea66c981d6316dd319b5f5cb7b1c3"
+    },
+    {
+      "seed": 550005,
+      "index": 5,
+      "unchanged": false,
+      "visual": true,
+      "timer": true,
+      "event": "ddc2e2a61c628880073469b2f6075643c2f71975a4fb0ac40332d56d5003c0dc"
+    },
+    {
+      "seed": 550006,
+      "index": 6,
+      "unchanged": false,
+      "visual": false,
+      "timer": false,
+      "event": "30483a37692f9e3224560a52c47133889007177faefc5286ed27facb914b0906"
+    },
+    {
+      "seed": 550007,
+      "index": 7,
+      "unchanged": false,
+      "visual": false,
+      "timer": false,
+      "event": "36108c881675a3bba81a4a4f4f89801de2ced700aed76001cad284dd4451f600"
+    },
+    {
+      "seed": 550011,
+      "index": 11,
+      "unchanged": false,
+      "visual": false,
+      "timer": false,
+      "event": "e9f8b03e342227583581b500e797f1958a632e92b484f8bb2ab6900a322d875d"
+    },
+    {
+      "seed": 550012,
+      "index": 12,
+      "unchanged": false,
+      "visual": false,
+      "timer": false,
+      "event": "52c4ff893096a4ac1696b9f41e3daf54b4e4ee9c99d6399a4bf1aac2c1154dad"
+    },
+    {
+      "seed": 550014,
+      "index": 14,
+      "unchanged": false,
+      "visual": true,
+      "timer": true,
+      "event": "47afb7d763aa3b352c699b2200564c7a08589e4910a5ebd86d4a6b3ae4ca5127"
+    },
+    {
+      "seed": 550015,
+      "index": 15,
+      "unchanged": false,
+      "visual": false,
+      "timer": false,
+      "event": "16a795e4513b42a244bdcf8ecb9b3b1d211ecb83069b7bf3377776a28bb21d4d"
+    }
+  ],
+  "detector_train_cv": [
+    {
+      "seed": 520000,
+      "n_clean": 6,
+      "n_drop": 9,
+      "false_alarms": 0,
+      "hit_frames": 9
+    },
+    {
+      "seed": 520001,
+      "n_clean": 5,
+      "n_drop": 10,
+      "false_alarms": 0,
+      "hit_frames": 8
+    },
+    {
+      "seed": 520003,
+      "n_clean": 5,
+      "n_drop": 10,
+      "false_alarms": 0,
+      "hit_frames": 0
+    },
+    {
+      "seed": 520005,
+      "n_clean": 6,
+      "n_drop": 4,
+      "false_alarms": 0,
+      "hit_frames": 4
+    },
+    {
+      "seed": 520006,
+      "n_clean": 4,
+      "n_drop": 5,
+      "false_alarms": 0,
+      "hit_frames": 5
+    },
+    {
+      "seed": 520007,
+      "n_clean": 7,
+      "n_drop": 8,
+      "false_alarms": 0,
+      "hit_frames": 1
+    },
+    {
+      "seed": 520009,
+      "n_clean": 5,
+      "n_drop": 10,
+      "false_alarms": 0,
+      "hit_frames": 10
+    },
+    {
+      "seed": 520011,
+      "n_clean": 4,
+      "n_drop": 9,
+      "false_alarms": 0,
+      "hit_frames": 9
+    },
+    {
+      "seed": 520012,
+      "n_clean": 6,
+      "n_drop": 9,
+      "false_alarms": 0,
+      "hit_frames": 9
+    },
+    {
+      "seed": 520015,
+      "n_clean": 5,
+      "n_drop": 9,
+      "false_alarms": 0,
+      "hit_frames": 9
+    },
+    {
+      "seed": 520018,
+      "n_clean": 6,
+      "n_drop": 10,
+      "false_alarms": 0,
+      "hit_frames": 8
+    },
+    {
+      "seed": 520023,
+      "n_clean": 5,
+      "n_drop": 9,
+      "false_alarms": 0,
+      "hit_frames": 9
+    }
+  ],
+  "detector": 0.463905331,
+  "n_neg": 680,
+  "n_pos": 102,
+  "reruns": [
+    {
+      "index": 0,
+      "kind": "clean",
+      "seed": 550000,
+      "trace": "30973b6952f5ed3360683362065c4aa40c3e362b6cd729e8422deb73e3a1c02d",
+      "triggered": false,
+      "effective": false,
+      "exact": true
+    },
+    {
+      "index": 12,
+      "kind": "slip",
+      "seed": 550012,
+      "trace": "2e3f502bfa3ad02b4be543a5dcb0361a3429ba04feaf99984c8b70b52ab1d843",
+      "triggered": true,
+      "effective": true,
+      "exact": true
+    },
+    {
+      "index": 0,
+      "kind": "clean",
+      "seed": 550000,
+      "trace": "30973b6952f5ed3360683362065c4aa40c3e362b6cd729e8422deb73e3a1c02d",
+      "triggered": false,
+      "effective": false,
+      "exact": true
+    },
+    {
+      "index": 1,
+      "kind": "slip",
+      "seed": 550001,
+      "trace": "38e2c9e8831590f28ae930f5bb6fa90bca7b1e6f51084149b5f7b8b863cbfcbc",
+      "triggered": true,
+      "effective": true,
+      "exact": true
+    },
+    {
+      "index": 0,
+      "kind": "clean",
+      "seed": 550000,
+      "trace": "30973b6952f5ed3360683362065c4aa40c3e362b6cd729e8422deb73e3a1c02d",
+      "triggered": false,
+      "effective": false,
+      "exact": true
+    },
+    {
+      "index": 1,
+      "kind": "slip",
+      "seed": 550001,
+      "trace": "38e2c9e8831590f28ae930f5bb6fa90bca7b1e6f51084149b5f7b8b863cbfcbc",
+      "triggered": true,
+      "effective": true,
+      "exact": true
+    }
+  ]
+}

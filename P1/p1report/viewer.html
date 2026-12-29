@@ -1,0 +1,15 @@
+<section id="viewer">
+<div class="cap">%%ORDER%%　/　同起点回放</div>
+<h2>同一张目标图，动作从哪一步分开</h2>
+<p>每一帧都来自实测动作在 PushT 中的物理重放，逐步对过状态。达标后停在成功画面。在下方切换模型，可以比较同一回合的原配、交换和对齐结果。</p>
+<div class="panel playback">
+<div class="pickers"><label class="select" id="view-seed-wrap">种子 <select id="view-seed"></select></label><label class="select">案例 <select id="view-case"></select></label></div>
+<div class="frames">
+<div class="frame"><label><select aria-label="左侧组合" id="left"></select></label><img id="left-view" alt="左侧模型在所选步的实际画面" width="224" height="224"><div id="left-out"></div></div>
+<div class="frame"><label><select aria-label="右侧组合" id="right"></select></label><img id="right-view" alt="右侧模型在所选步的实际画面" width="224" height="224"><div id="right-out"></div></div>
+<div class="frame goal"><b>目标图</b><img id="goal-view" alt="当前回合共用的目标图" width="224" height="224"><div id="goal-out"></div></div>
+</div>
+<div class="control"><button id="play" type="button">回放</button><input aria-label="选择原始动作步" type="range" value="0" step="1" min="0" max="50" id="player"><span id="step"></span></div>
+<p class="mini" id="sample"></p>
+</div>
+</section>

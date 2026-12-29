@@ -1,0 +1,10 @@
+﻿arm,denominator,n,held,active_retry_held,ran_early,detected_after,median_delay_commands,held_without_active_retry,wilson_lower,wilson_upper
+unchanged,attempted,16,2,0,0,0,,2,0,19.36
+unchanged,effective,11,1,0,0,0,,1,0,25.88
+unchanged,matched,10,1,0,0,0,,1,0,27.75
+visual,attempted,16,10,5,1,9,5.0,5,14.16,55.6
+visual,effective,11,6,5,1,9,5.0,1,21.27,71.99
+visual,matched,10,6,5,0,9,5.0,1,23.66,76.34
+timer,attempted,16,10,5,0,10,10.0,5,14.16,55.6
+timer,effective,11,6,5,0,10,10.0,1,21.27,71.99
+timer,matched,10,6,5,0,9,10.0,1,23.66,76.34

@@ -1,0 +1,28 @@
+{
+  "width": 1360,
+  "height": 840,
+  "frames": 994,
+  "fps": 24,
+  "chapters": [
+    {
+      "seed": 550001,
+      "release_at_command": 75,
+      "retry_at_command": 85,
+      "start_frame": 0,
+      "frames": 497,
+      "unchanged": "retry_unchanged_slip_001",
+      "visual": "retry_visual_slip_001",
+      "shared_frames_before_retry": 119
+    },
+    {
+      "seed": 550006,
+      "release_at_command": 90,
+      "retry_at_command": 95,
+      "start_frame": 497,
+      "frames": 497,
+      "unchanged": "retry_unchanged_slip_006",
+      "visual": "retry_visual_slip_006",
+      "shared_frames_before_retry": 129
+    }
+  ]
+}

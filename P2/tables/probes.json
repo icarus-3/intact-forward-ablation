@@ -1,0 +1,101 @@
+{
+  "visual": [
+    {
+      "kind": "move",
+      "eligible": 16,
+      "real_native": 10,
+      "real_held": 10,
+      "native": 2,
+      "held": 1,
+      "real_held_same_time": 2,
+      "held_same_time": 0,
+      "only_realtime": 9,
+      "only_recorded": 0,
+      "repeats": 16
+    },
+    {
+      "kind": "bump",
+      "eligible": 9,
+      "real_native": 8,
+      "real_held": 8,
+      "native": 8,
+      "held": 8,
+      "real_held_same_time": 3,
+      "held_same_time": 4,
+      "only_realtime": 0,
+      "only_recorded": 0,
+      "repeats": 3
+    },
+    {
+      "kind": "slip",
+      "eligible": 10,
+      "real_native": 0,
+      "real_held": 0,
+      "native": 0,
+      "held": 0,
+      "real_held_same_time": 0,
+      "held_same_time": 0,
+      "only_realtime": 0,
+      "only_recorded": 0,
+      "repeats": 10
+    }
+  ],
+  "limits": [
+    {
+      "kind": "clean",
+      "n": 16,
+      "touched": 2,
+      "diverged": 2,
+      "old_native": 12,
+      "native": 13,
+      "old_held": 12,
+      "held": 13,
+      "old_strict": 0,
+      "strict": 0,
+      "old_effective": 0,
+      "effective": 0
+    },
+    {
+      "kind": "move",
+      "n": 16,
+      "touched": 3,
+      "diverged": 3,
+      "old_native": 9,
+      "native": 9,
+      "old_held": 9,
+      "held": 9,
+      "old_strict": 9,
+      "strict": 9,
+      "old_effective": 16,
+      "effective": 16
+    },
+    {
+      "kind": "bump",
+      "n": 16,
+      "touched": 4,
+      "diverged": 4,
+      "old_native": 9,
+      "native": 10,
+      "old_held": 9,
+      "held": 10,
+      "old_strict": 6,
+      "strict": 6,
+      "old_effective": 9,
+      "effective": 9
+    },
+    {
+      "kind": "slip",
+      "n": 16,
+      "touched": 6,
+      "diverged": 6,
+      "old_native": 0,
+      "native": 0,
+      "old_held": 0,
+      "held": 0,
+      "old_strict": 0,
+      "strict": 0,
+      "old_effective": 11,
+      "effective": 11
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿kind,n,touched,diverged,old_native,native,old_held,held,old_strict,strict,old_effective,effective
+clean,16,2,2,12,13,12,13,0,0,0,0
+move,16,3,3,9,9,9,9,9,9,16,16
+bump,16,4,4,9,10,9,10,6,6,9,9
+slip,16,6,6,0,0,0,0,0,0,11,11

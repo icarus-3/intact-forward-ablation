@@ -1,0 +1,20 @@
+{
+  "selected": 1000,
+  "total_frames": 90691,
+  "commands": 89691,
+  "windows": 55691,
+  "attempts": 1001,
+  "variants": {
+    "2": 510,
+    "0": 490
+  },
+  "unique_pixels": 1000,
+  "training_rgb_digest": "443670f6401adccc7c73ca30103c9cbaab6dcec86c9b066ecb541c1b73785658",
+  "simulator_touched_both": 1000,
+  "native_end": 1000,
+  "train_test_identical_reset_views": 0,
+  "verified_reset_labels": 1000,
+  "identical_trajectory_images": true,
+  "identical_action_windows": true,
+  "raw_archive": "3939260baec62c97f88556b3909eacaebc83d77bab2b2e74ce22b068aadaf563"
+}

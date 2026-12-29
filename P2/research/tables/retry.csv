@@ -1,0 +1,7 @@
+﻿arm,kind,n,native,held,triggered,effective,detected,effective_detection,strict,grounded_retry
+unchanged,clean,16,16,14,0,0,0,0,0,0
+unchanged,slip,16,3,2,15,11,0,0,0,0
+visual,clean,16,16,14,0,0,1,0,0,0
+visual,slip,16,12,10,15,11,13,9,5,5
+timer,clean,16,16,14,0,0,1,0,0,0
+timer,slip,16,12,10,15,11,14,10,5,5

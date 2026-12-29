@@ -1,0 +1,4 @@
+﻿kind,eligible,real_native,real_held,native,held,real_held_same_time,held_same_time,only_realtime,only_recorded,repeats
+move,16,10,10,2,1,2,0,9,0,16
+bump,9,8,8,8,8,3,4,0,0,3
+slip,10,0,0,0,0,0,0,0,0,10

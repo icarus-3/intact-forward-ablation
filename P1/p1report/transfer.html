@@ -1,0 +1,31 @@
+<section id="exchange">
+<div class="heading"><div><div class="cap">%%ORDER%%　/　模块交换</div>
+<h2>把一个模型的视觉特征交给另一个控制器</h2></div>
+<label class="select">训练种子 <select id="transfer-seed" aria-label="交换实验的训练种子"></select></label></div>
+<p><b>斜杠左侧是 Encoder，右侧是 Actor。</b>例如 B/D 把当前图和目标图都交给 B 的 ViT 与投影层，再由 D 的动作编码器、共享 Transformer 和动作头输出指令。BN 参数和运行统计量随 Encoder 移动。交换及线性对齐阶段，原模型的权重保持不变。</p>
+<div id="transfer-panel" class="panel">
+<div class="heading sectionline"><h3>闭环成功率</h3><div id="condition" class="switch" aria-label="选择条件" role="group"></div></div>
+<div class="pairs" id="transfer-grid"></div>
+<div class="footp" id="restored"></div>
+</div>
+<p class="mini">固定右侧控制器。恢复比例按「对齐后减直接交换」除以「原配减直接交换」计算。分母较小时，先看百分点。所选条件每个训练种子的试次数为 <b id="denom"></b>。</p>
+<div class="scroll"><table class="gridtbl" id="transfer-table">
+<caption>各项成功率 <span id="transfer-caption"></span></caption>
+<thead></thead><tbody></tbody></table></div>
+<div id="xdetails"></div>
+<div class="two">
+<article class="panel"><h3>Z 本身能对齐多少</h3>
+<p class="mini">用训练分区的 150 个起始姿态组拟合 192 × 192 的线性映射。下表在训练分区另外 17 组的 6,868 帧上计算，数值越高越好。</p>
+<div class="scroll"><table id="r2-map" class="plain"><thead><tr><th>方向</th><th>原始余弦</th><th>对齐余弦</th><th>对齐 R²</th><th>位移得分</th></tr></thead><tbody></tbody></table></div>
+</article>
+<article class="panel"><h3>换一个目标，第一步跟着变吗</h3>
+<p class="mini">固定起点和历史，仅将目标图从示范第 25 步换为第 50 步。比较首个动作变化与原配 Actor 的方向。整组动作差拼接后算余弦，1 表示同向。</p>
+<div class="scroll"><table id="cue" class="plain"><thead><tr><th>组合</th><th>直接交换</th><th>线性对齐</th><th>改善</th></tr></thead><tbody></tbody></table></div>
+</article>
+</div>
+<details><summary>怎样解读交换和线性对齐</summary>
+<p>每个种子内，只要留出起点成功率较同一 Actor 的原配低至少 10 个百分点，或跌幅超过一半，就补做双向对齐。每条训练轨迹抽 4 帧，同一帧分别取 B、D 输出。拟合只需要 60,600 对特征。岭回归经过原点，正则强度为输入二阶矩平均特征值的 0.001 倍。没有使用任务标签、控制动作、测试画面或评测分数拟合映射。当前图和目标图使用同一张映射矩阵。</p>
+<p>R² 衡量从一个 Encoder 预测另一个 Encoder 输出的程度。位移得分用同轨迹相邻采样帧间的特征变化计算，为 1 减去位移预测总平方误差与真实位移总平方和之比。两个指标都依赖拟合方向。对齐还会改变尺度及有效维数。</p>
+<p>原配 Actor 在自己的坐标系中学习。直接交换失效只说明原接口无法直接通用。线性对齐后仍有差距，可能来自映射不充分、任务信息差异、训练分布以外的状态，或联合训练中的共同适应。要检验哪套特征更易复用，还要看冻结后重训相同新 Actor 的结果。</p>
+</details>
+</section>

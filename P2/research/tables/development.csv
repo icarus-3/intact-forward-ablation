@@ -1,0 +1,10 @@
+﻿category,tag,steps,condition,seed,episodes,success,sustained,grasp,closed_contact,summed_peak,selected,training_hash
+ACT-ImageNet,act_img_abs,1600,absolute,4002,8,2,7,7,8,0.34542781114578247,False,1009c2b7654880b3539cd703bbc8c93cd6a0a68f307bb3c7c545fd506c807407
+ACT-ImageNet,act_img_rel,1600,relative,4002,8,4,5,5,8,0.2819622755050659,True,69c2be8e551954ea087f25b04cf4e210b5c6a6e3f7c839723fc836ef79020417
+ACT,act_scratch_abs,1600,absolute,4002,8,1,3,3,6,0.1437472105026245,True,81961aebe7fdda535e75a3126d882bc8f92d49faed8d23650e9f7847aa2c5440
+ACT,act_scratch_rel,1600,relative,4002,8,0,1,1,4,0.0372544527053833,False,b386da91f45f097713fa3871ebc989af7fb964e3a984ddc2c4f431cf12296604
+DP,dp_abs,1600,absolute,4002,8,0,0,0,1,0.0,False,10e56df2f316e3da833e88ab0ab9d97f74fec6973d008bc589ca725042701281
+DP,dp_rel,1600,relative,4002,8,0,0,0,3,0.0006955265998840332,True,cdd9b5deb0dd8df97c2faa6d277e28d971db620eca1c3ad5e0165d55b1c8f30d
+ACT-ImageNet-long,act_img_abs64,6400,absolute,4002,8,0,3,4,7,0.15407496690750122,False,f62e6aad71a8c281dc52e0cc198606204d3a9788ae19514d22473aa7fc322b76
+ACT-ImageNet-long,act_img_rel64,6400,relative,4002,8,8,8,8,8,0.4676845669746399,True,ee0ef7b07d24eacfbe80c0bdb7b81b41deae68589524e28514e98bdbd39e010d
+DP-long,dp_rel64,6400,relative,4002,8,2,3,3,5,0.21888864040374756,True,568d2aef9a1fdfeb00b803b6b53d5e55cec521612863d8aecf1c81075f4fba2e

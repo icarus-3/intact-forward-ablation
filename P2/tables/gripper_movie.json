@@ -1,0 +1,30 @@
+{
+  "width": 1440,
+  "height": 962,
+  "frames": 570,
+  "fps": 24,
+  "chapters": [
+    {
+      "seed": 475200,
+      "start_frame": 0,
+      "frames": 285,
+      "sources": [
+        "35dccb05e36928e53ef080e31c0f5bd0bcf846e6502025178a3f8017d9086d7a",
+        "0b12b24af8ebd0dc2919dbe383a7976eee342e5aceb05bfecbc2349209b589f3",
+        "f1dd05bfe707c1df2e6641dedd20174957690b909855f3377bf57dd9cd6e93fa",
+        "925ba0b136cd2cb4abcd0ab07713c1fe6c765cced9e08479f14febd32501d91c"
+      ]
+    },
+    {
+      "seed": 475204,
+      "start_frame": 285,
+      "frames": 285,
+      "sources": [
+        "f392269f012b37b3811afbcfc3bee5939747cacb9213d42443d5843e38e06d2a",
+        "3f8f914d869a99c9e28b8b6680b562a5edf308486ee38863317f31e3415e03f0",
+        "ee65f4dbd820bb2a1e3b2de99fc75a7c0b32eeeeada6a52bca84a0581e7b8d27",
+        "68512ff863a5f294df7d08bc944ab5b6933d0d4bd0087cfd2bd02fdf5fd38ebd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "task": "grab_roller",
+  "seeds": [
+    3072,
+    3073,
+    3074
+  ],
+  "episodes": 180,
+  "starts": [
+    {
+      "episode": 40,
+      "scene": 41,
+      "first_close": 55,
+      "held": 0,
+      "approach": 45,
+      "pinch": 55
+    },
+    {
+      "episode": 41,
+      "scene": 42,
+      "first_close": 52,
+      "held": 0,
+      "approach": 40,
+      "pinch": 50
+    },
+    {
+      "episode": 42,
+      "scene": 43,
+      "first_close": 61,
+      "held": 0,
+      "approach": 50,
+      "pinch": 60
+    },
+    {
+      "episode": 43,
+      "scene": 44,
+      "first_close": 59,
+      "held": 0,
+      "approach": 45,
+      "pinch": 55
+    },
+    {
+      "episode": 44,
+      "scene": 45,
+      "first_close": 53,
+      "held": 0,
+      "approach": 40,
+      "pinch": 50
+    },
+    {
+      "episode": 45,
+      "scene": 46,
+      "first_close": 67,
+      "held": 0,
+      "approach": 55,
+      "pinch": 65
+    },
+    {
+      "episode": 46,
+      "scene": 47,
+      "first_close": 56,
+      "held": 0,
+      "approach": 45,
+      "pinch": 55
+    },
+    {
+      "episode": 47,
+      "scene": 48,
+      "first_close": 56,
+      "held": 0,
+      "approach": 45,
+      "pinch": 55
+    },
+    {
+      "episode": 48,
+      "scene": 49,
+      "first_close": 54,
+      "held": 0,
+      "approach": 40,
+      "pinch": 50
+    },
+    {
+      "episode": 49,
+      "scene": 50,
+      "first_close": 65,
+      "held": 0,
+      "approach": 55,
+      "pinch": 65
+    }
+  ],
+  "changes": {
+    "B_approach": {
+      "mean": 30.0,
+      "lo": 3.3333333333333286,
+      "hi": 56.666666666666664,
+      "by_seed": [
+        30.0,
+        30.0,
+        30.0
+      ],
+      "pos": 3,
+      "neg": 0,
+      "minimum": 30.0,
+      "maximum": 30.0,
+      "sd": 0.0,
+      "omit_min": 30.0,
+      "omit_max": 30.0,
+      "gains": [
+        3,
+        3,
+        5
+      ],
+      "drops": [
+        0,
+        0,
+        2
+      ],
+      "positive_groups": 6,
+      "negative_groups": 2,
+      "min_group": -33.333333333333336,
+      "max_group": 100.0
+    },
+    "B_pinch": {
+      "mean": 30.0,
+      "lo": -3.3333333333333286,
+      "hi": 63.33333333333332,
+      "by_seed": [
+        20.0,
+        40.0,
+        30.0
+      ],
+      "pos": 3,
+      "neg": 0,
+      "minimum": 20.0,
+      "maximum": 40.0,
+      "sd": 10.0,
+      "omit_min": 25.0,
+      "omit_max": 35.0,
+      "gains": [
+        3,
+        4,
+        5
+      ],
+      "drops": [
+        1,
+        0,
+        2
+      ],
+      "positive_groups": 6,
+      "negative_groups": 2,
+      "min_group": -66.66666666666667,
+      "max_group": 100.0
+    },
+    "D_approach": {
+      "mean": 30.0,
+      "lo": 0.0,
+      "hi": 60.0,
+      "by_seed": [
+        40.0,
+        40.0,
+        10.0
+      ],
+      "pos": 3,
+      "neg": 0,
+      "minimum": 10.0,
+      "maximum": 40.0,
+      "sd": 17.320508075688775,
+      "omit_min": 25.0,
+      "omit_max": 40.0,
+      "gains": [
+        4,
+        4,
+        3
+      ],
+      "drops": [
+        0,
+        0,
+        2
+      ],
+      "positive_groups": 5,
+      "negative_groups": 2,
+      "min_group": -33.333333333333336,
+      "max_group": 100.0
+    },
+    "D_pinch": {
+      "mean": 36.666666666666664,
+      "lo": 13.333333333333329,
+      "hi": 63.33333333333333,
+      "by_seed": [
+        40.0,
+        40.0,
+        30.0
+      ],
+      "pos": 3,
+      "neg": 0,
+      "minimum": 30.0,
+      "maximum": 40.0,
+      "sd": 5.773502691896258,
+      "omit_min": 35.0,
+      "omit_max": 40.0,
+      "gains": [
+        4,
+        4,
+        3
+      ],
+      "drops": [
+        0,
+        0,
+        0
+      ],
+      "positive_groups": 5,
+      "negative_groups": 0,
+      "min_group": 0.0,
+      "max_group": 100.0
+    }
+  }
+}

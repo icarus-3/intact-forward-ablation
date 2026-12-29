@@ -1,0 +1,13 @@
+﻿tag,kind,n,native,held,triggered,effective,recovered,recovered_held,strict,strict_per_effective,observed,retry
+act_img_rel64,clean,16,16,16,0,0,0,0,0,,0,0
+act_img_rel64,move,16,10,10,16,16,10,10,10,0.625,16,16
+act_img_rel64,bump,16,15,15,9,9,8,8,8,0.8888888888888888,9,9
+act_img_rel64,slip,16,0,0,16,10,0,0,0,0.0,10,0
+extra_clean,clean,16,16,15,0,0,0,0,0,,0,0
+extra_clean,move,16,10,10,16,16,10,10,10,0.625,16,16
+extra_clean,bump,16,15,14,9,9,8,8,8,0.8888888888888888,9,9
+extra_clean,slip,16,1,0,15,12,0,0,0,0.0,12,0
+extra_recovery,clean,16,12,12,0,0,0,0,0,,0,0
+extra_recovery,move,16,9,9,16,16,9,9,9,0.5625,16,12
+extra_recovery,bump,16,9,9,9,9,6,6,6,0.6666666666666666,9,9
+extra_recovery,slip,16,0,0,15,11,0,0,0,0.0,11,0

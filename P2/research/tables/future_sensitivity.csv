@@ -1,0 +1,13 @@
+﻿encoder,source,subset,n,windows,vs_copy,vs_swapped,wins_copy,median_vs_copy,prediction_sse_share
+ik_s1_D,teacher,all,16,250,0.68962,0.64613,14,0.65689,1.0
+ik_s1_D,teacher,first_10_predictions,16,160,0.56555,0.64437,14,0.5045,0.62601
+ik_s1_D,act,all,50,1072,7.68564,0.87083,9,2.17082,1.0
+ik_s1_D,act,first_10_predictions,50,500,1.47798,0.87757,16,1.43382,0.12585
+ik_s1_D,act,native_success,47,841,1.84277,0.87591,9,2.05988,0.20551
+ik_s1_D,act,timeout,3,231,42.73983,0.86953,0,40.31292,0.79449
+ik_s5_D,teacher,all,16,250,0.03392,0.09287,16,0.03446,1.0
+ik_s5_D,teacher,first_10_predictions,16,160,0.02112,0.07002,16,0.02042,0.57855
+ik_s5_D,act,all,50,1072,5.70518,0.93559,27,0.90304,1.0
+ik_s5_D,act,first_10_predictions,50,500,0.56428,0.76459,41,0.59845,0.08171
+ik_s5_D,act,native_success,47,841,0.84624,0.76914,27,0.83775,0.1341
+ik_s5_D,act,timeout,3,231,51.48137,0.96803,0,45.01472,0.8659

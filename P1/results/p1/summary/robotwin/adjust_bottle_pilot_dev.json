@@ -1,0 +1,448 @@
+{
+  "task": "adjust_bottle",
+  "exp": "pilot",
+  "split": "dev",
+  "n": 8,
+  "seeds": [
+    4002
+  ],
+  "training_success": 39,
+  "windows": 3223,
+  "eligible": 40,
+  "metrics": {
+    "success": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "gains": [
+            0
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 0,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 0.0
+        }
+      },
+      "recovery": {},
+      "upper_any_scene_95": 0.31234397806636793
+    },
+    "contact": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 25.0,
+          "lo": 0.0,
+          "hi": 62.5,
+          "by_seed": [
+            25.0
+          ],
+          "pos": 1,
+          "neg": 0,
+          "minimum": 25.0,
+          "maximum": 25.0,
+          "hits": [
+            2
+          ]
+        },
+        "D": {
+          "mean": 75.0,
+          "lo": 37.5,
+          "hi": 100.0,
+          "by_seed": [
+            75.0
+          ],
+          "pos": 1,
+          "neg": 0,
+          "minimum": 75.0,
+          "maximum": 75.0,
+          "hits": [
+            6
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 50.0,
+          "lo": 12.5,
+          "hi": 87.5,
+          "by_seed": [
+            50.0
+          ],
+          "pos": 1,
+          "neg": 0,
+          "minimum": 50.0,
+          "maximum": 50.0,
+          "gains": [
+            4
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 4,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 100.0
+        }
+      },
+      "recovery": {}
+    },
+    "grip": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "gains": [
+            0
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 0,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 0.0
+        }
+      },
+      "recovery": {},
+      "upper_any_scene_95": 0.31234397806636793
+    },
+    "contact_closed": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "gains": [
+            0
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 0,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 0.0
+        }
+      },
+      "recovery": {},
+      "upper_any_scene_95": 0.31234397806636793
+    },
+    "grasp": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "gains": [
+            0
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 0,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 0.0
+        }
+      },
+      "recovery": {},
+      "upper_any_scene_95": 0.31234397806636793
+    },
+    "sustained": {
+      "n": 8,
+      "clusters": 8,
+      "seeds": [
+        4002
+      ],
+      "rates": {
+        "B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        },
+        "D": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "hits": [
+            0
+          ]
+        }
+      },
+      "effects": {
+        "D-B": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "by_seed": [
+            0.0
+          ],
+          "pos": 0,
+          "neg": 0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "gains": [
+            0
+          ],
+          "drops": [
+            0
+          ],
+          "positive_groups": 0,
+          "negative_groups": 0,
+          "min_group": 0.0,
+          "max_group": 0.0
+        }
+      },
+      "recovery": {},
+      "upper_any_scene_95": 0.31234397806636793
+    },
+    "max_lift": {
+      "B": {
+        "cm": 0.183018296957016,
+        "by_seed": [
+          0.183018296957016
+        ]
+      },
+      "D": {
+        "cm": 0.06498992443084717,
+        "by_seed": [
+          0.06498992443084717
+        ]
+      }
+    },
+    "max_grasp_lift": {
+      "B": {
+        "cm": 0.0,
+        "by_seed": [
+          0.0
+        ]
+      },
+      "D": {
+        "cm": 0.0,
+        "by_seed": [
+          0.0
+        ]
+      }
+    }
+  },
+  "goal_matches": 8,
+  "decisions": 1280,
+  "actions": 6400,
+  "actor_replay": true,
+  "raw_trials": 16,
+  "pairing": true,
+  "scene_seeds": [
+    200001,
+    200002,
+    200003,
+    200005,
+    200006,
+    200007,
+    200011,
+    200012
+  ],
+  "rejected": 5
+}
